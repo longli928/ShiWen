@@ -17,8 +17,8 @@ android {
         applicationId = "com.ShiWen"
         minSdk = 21
         targetSdk = 28
-        versionCode = 158
-        versionName = "1.1.0-v323"
+        versionCode = 323
+        versionName = "1.1.3"
     }
 
     signingConfigs {

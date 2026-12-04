@@ -9,6 +9,7 @@ local.properties
 交付包/
 备份/
 重写项目文档.MD
+source/build.ps1
 
 # 构建与签名产物
 *.apk
