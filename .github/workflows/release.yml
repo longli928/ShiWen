@@ -44,6 +44,7 @@ jobs:
           version=$(sed -n 's/.*versionName = "\(.*\)".*/\1/p' source/app/build.gradle.kts | head -n1)
           apk=$(ls source/app/build/outputs/apk/release/*.apk | head -n1)
           cp "$apk" "out/ShiWen-${version}.apk"
+          echo "APP_VERSION=$version" >> "$GITHUB_ENV"
           ls -l out
 
       - uses: actions/upload-artifact@v7
@@ -52,9 +53,13 @@ jobs:
           path: out/*.apk
 
       - name: Attach to Release
-        if: startsWith(github.ref, 'refs/tags/')
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          gh release upload "${GITHUB_REF_NAME}" out/*.apk --clobber ||
-          gh release create "${GITHUB_REF_NAME}" out/*.apk --title "${GITHUB_REF_NAME}" --notes "ShiWen ${GITHUB_REF_NAME}"
+          if [[ "$GITHUB_REF" == refs/tags/* ]]; then
+            tag="$GITHUB_REF_NAME"
+          else
+            tag="v$APP_VERSION"
+          fi
+          gh release upload "$tag" out/*.apk --clobber ||
+          gh release create "$tag" out/*.apk --title "$tag" --notes "ShiWen $tag"
