@@ -1,32 +1,36 @@
 import java.util.Base64
+import java.util.Properties
 
 plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.android")
 }
 
-// 签名来源优先级：环境变量（GitHub Actions Secrets） > 本机 keystore 文件 > debug 签名
-val localKeystore = file("F:/ykf/this_1/longli928.jks")
-val localPassFile = file("F:/ykf/this_1/longli928.pass")
+// 签名来源：环境变量（CI Secrets） > local.properties（本地私有，不入库） > debug 签名
+val localProps = Properties().apply {
+    rootProject.file("local.properties").takeIf { it.exists() }?.inputStream()?.use { load(it) }
+}
 
-val ciKeystoreBase64 = System.getenv("SIGNING_KEY_STORE_BASE64")
-val ciKeystorePath = System.getenv("SIGNING_KEY_STORE")
+fun signingValue(localKey: String, envKey: String): String? =
+    System.getenv(envKey)?.takeIf { it.isNotBlank() }
+        ?: localProps.getProperty(localKey)?.takeIf { it.isNotBlank() }
+
+val keystoreBase64 = signingValue("signing.keyStoreBase64", "SIGNING_KEY_STORE_BASE64")
+val keystorePath = signingValue("signing.keyStore", "SIGNING_KEY_STORE")
 
 val releaseKeystore: File? = when {
-    !ciKeystoreBase64.isNullOrBlank() ->
+    keystoreBase64 != null ->
         layout.buildDirectory.file("ci-release.jks").get().asFile.also {
             it.parentFile.mkdirs()
-            it.writeBytes(Base64.getMimeDecoder().decode(ciKeystoreBase64))
+            it.writeBytes(Base64.getMimeDecoder().decode(keystoreBase64))
         }
-    !ciKeystorePath.isNullOrBlank() -> file(ciKeystorePath)
-    localKeystore.exists() -> localKeystore
+    keystorePath != null -> file(keystorePath)
     else -> null
 }
 
-val localPassLines = if (localPassFile.exists()) localPassFile.readLines() else emptyList()
-val releaseStorePassword = System.getenv("SIGNING_STORE_PASSWORD") ?: localPassLines.getOrNull(0)?.trim()
-val releaseKeyAlias = System.getenv("SIGNING_KEY_ALIAS") ?: "longli928"
-val releaseKeyPassword = System.getenv("SIGNING_KEY_PASSWORD") ?: localPassLines.getOrNull(1)?.trim()
+val releaseStorePassword = signingValue("signing.storePassword", "SIGNING_STORE_PASSWORD")
+val releaseKeyAlias = signingValue("signing.keyAlias", "SIGNING_KEY_ALIAS") ?: "longli928"
+val releaseKeyPassword = signingValue("signing.keyPassword", "SIGNING_KEY_PASSWORD")
 
 val hasReleaseSigning = releaseKeystore != null &&
     !releaseStorePassword.isNullOrBlank() && !releaseKeyPassword.isNullOrBlank()
