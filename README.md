@@ -13,6 +13,10 @@
   <img src="https://img.shields.io/badge/License-MIT-%234B8BBE" alt="License MIT">
 </p>
 
+<p align="center">
+  <img src="screenshots/poster-saved.jpg" width="300" alt="诗文 · 海报">
+</p>
+
 《诗文》是一款简洁轻量的古诗文阅读应用，支持  **Android 5.0（API 21）及以上**系统。
 
 本项目基于原作者 **@devilist01** 开发的《古诗文》（商店版 1.3.2，包名 `app.errang.com.poems`）的反编译产物，将界面、业务逻辑与网络层完整重写为 Kotlin 工程。重写版包名 `com.ShiWen`，界面风格与交互流程沿用原版。
@@ -25,9 +29,9 @@
 | :---: | :---: | :---: | :---: |
 | <img src="screenshots/poems.jpg" width="180" alt="首页 · 诗文"> | <img src="screenshots/sentences.jpg" width="180" alt="首页 · 章句"> | <img src="screenshots/read-horizontal.jpg" width="180" alt="阅读 · 横排"> | <img src="screenshots/read-vertical.jpg" width="180" alt="阅读 · 竖排"> |
 
-| 首页 · 一首 | 夜间模式 | 海报预览 | 海报成品 |
-| :---: | :---: | :---: | :---: |
-| <img src="screenshots/onepoem.jpg" width="180" alt="首页 · 一首"> | <img src="screenshots/night.jpg" width="180" alt="夜间模式"> | <img src="screenshots/poster-preview.jpg" width="180" alt="海报预览"> | <img src="screenshots/poster-saved.jpg" width="180" alt="海报成品"> |
+| 首页 · 一首 | 夜间模式 | 海报预览 |
+| :---: | :---: | :---: |
+| <img src="screenshots/onepoem.jpg" width="180" alt="首页 · 一首"> | <img src="screenshots/night.jpg" width="180" alt="夜间模式"> | <img src="screenshots/poster-preview.jpg" width="180" alt="海报预览"> |
 
 ---
 
