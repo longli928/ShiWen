@@ -1,34 +1,55 @@
-# 诗文
+<p align="center">
+  <img src="screenshots/app_icon.png" width="96" height="96" alt="诗文">
+</p>
 
-《诗文》是一款古典诗文阅读应用，支持 Android 5.0（API 21）及以上系统。
+<h1 align="center">诗文</h1>
+
+<p align="center">古典诗文阅读应用 · 重写版</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Android-5.0%2B-%233DDC84?logo=android&logoColor=white" alt="Android 5.0+">
+  <img src="https://img.shields.io/badge/Kotlin-1.9-%237F52FF?logo=kotlin&logoColor=white" alt="Kotlin 1.9">
+  <img src="https://img.shields.io/badge/Compose-UI-%234285F4?logo=jetpackcompose&logoColor=white" alt="Jetpack Compose">
+  <img src="https://img.shields.io/badge/License-MIT-%234B8BBE" alt="License MIT">
+</p>
+
+《诗文》是一款古典诗文阅读应用，支持 **Android 5.0（API 21）及以上**系统。
 
 本项目基于原作者 **@devilist01** 开发的《古诗文》（商店版 1.3.2，包名 `app.errang.com.poems`）的反编译产物，将界面、业务逻辑与网络层完整重写为 Kotlin 工程。重写版包名 `com.ShiWen`，界面风格与交互流程沿用原版。
 
-## 预览截图
+---
+
+## 预览
 
 <p align="center">
-  <img src="screenshots/home.png" width="320" alt="首页 · 章句列表">
+  <img src="screenshots/home.png" width="300" alt="首页 · 章句列表">
+  <br>
+  <sub>首页 · 章句列表</sub>
 </p>
+
+---
 
 ## 功能特性
 
 | 模块 | 说明 |
-|---|---|
-| 首页 | 诗文、章句、典籍三类内容，切换顺滑，列表滚动有入场动效 |
-| 阅读 | 横排、竖排两种版式，字号、字距、行距均可调节；原文与译文、注解、赏析并列对照 |
-| 翻章 | 左右或上下滑动即可翻章，长篇短篇都能顺畅衔接 |
-| 典籍 | 诗经、楚辞、论语、四书五经，可从目录直达任意篇目 |
-| 检索 | 按关键词检索诗文，按朝代、体裁筛选章句，内置汉字词典可查字义与词句 |
-| 收藏 | 云端收藏、生字收藏、本地收藏三类，登录后可多端同步，也支持导出 |
-| 问 AI | 译文、注解、赏析与自由问答，选中内容即可追问 |
-| 锁屏 | 时间、日期与诗文组成的锁屏，随系统息屏，点亮即见 |
-| 海报 | 一键生成古风长图，可换纸纹主题、加印章落款，直接保存到相册 |
-| 小部件 | 桌面展示每日诗文 |
+| :--- | :--- |
+| **首页** | 诗文、章句、典籍三类内容，切换顺滑，列表滚动有入场动效 |
+| **阅读** | 横排、竖排两种版式，字号、字距、行距均可调节；原文与译文、注解、赏析并列对照 |
+| **翻章** | 左右或上下滑动即可翻章，长篇短篇都能顺畅衔接 |
+| **典籍** | 诗经、楚辞、论语、四书五经，可从目录直达任意篇目 |
+| **检索** | 按关键词检索诗文，按朝代、体裁筛选章句，内置汉字词典可查字义与词句 |
+| **收藏** | 云端收藏、生字收藏、本地收藏三类，登录后可多端同步，也支持导出 |
+| **问 AI** | 译文、注解、赏析与自由问答，选中内容即可追问 |
+| **锁屏** | 时间、日期与诗文组成的锁屏，随系统息屏，点亮即见 |
+| **海报** | 一键生成古风长图，可换纸纹主题、加印章落款，直接保存到相册 |
+| **小部件** | 桌面展示每日诗文 |
+
+---
 
 ## 数据来源
 
 | 数据 | 来源 |
-|---|---|
+| :--- | :--- |
 | 诗文、章句、典籍正文与作者、朝代、体裁等信息 | ChinesePoetry（[chinesepoetry.space](https://www.chinesepoetry.space/)），主站不可用时自动切换至自建备用接口 |
 | 作者头像 | 古文岛 |
 | 锁屏与桌面小部件的每日一句 | 今日诗词（[jinrishici.com](https://www.jinrishici.com/)） |
@@ -36,16 +57,20 @@
 | 正文与海报字体 | [霞鹜新致宋（LXGW Neo ZhiSong）](https://github.com/lxgw/LxgwNeoZhiSong)，作者 lxgw |
 | 离线词典 | 应用内置词库 |
 
+---
+
 ## 技术栈
 
 | 项 | 选型 |
-|---|---|
+| :--- | :--- |
 | 语言 | Kotlin |
 | UI | AppCompat + Material Components + RecyclerView；首页框架、锁屏与液态玻璃 Tab 使用 Jetpack Compose |
 | 构建 | Gradle 8.13 + AGP 8.13 + Kotlin 1.9.23，JDK 17 |
 | SDK | minSdk 21 / targetSdk 28 / compileSdk 36 |
 | 打包 | R8 仅做代码与资源收缩，不混淆，类名方法名保持明文 |
 | 网络与存储 | 原生 HTTP 封装；SharedPreferences + SQLite |
+
+---
 
 ## 工程结构
 
@@ -66,10 +91,12 @@
 │        │  └─ data/ core/ widget/ appwidget/
 │        ├─ res/              布局、图形、配色与海报背景
 │        └─ assets/           字体、词典与协议页面
-├─ screenshots/               预览截图
+├─ screenshots/               应用图标与预览截图
 ├─ README.md
 └─ LICENSE
 ```
+
+---
 
 ## 隐私
 
@@ -77,11 +104,15 @@
 - 阅读、收藏等数据默认保存在本机；登录后收藏会同步到云端。
 - AI 功能仅上传所问的诗文与问题文本。
 
+---
+
 ## 声明
 
 - 本项目为个人学习性质的重写实现，与原版应用的作者及发布方无关。
 - 诗文内容版权归原作者与内容提供方所有，本仓库仅提供阅读工具，不作商业用途；如有版权问题请联系处理。
 - AI 生成的译文、注解、赏析仅供参考，不代表原文定论。
+
+---
 
 ## 开源许可
 
