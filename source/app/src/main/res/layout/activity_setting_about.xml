@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.AppBarLayout android:theme="@style/AppTheme.AppBarOverlay" android:id="@id/app_bar" android:layout_width="fill_parent" android:layout_height="wrap_content" app:elevation="2.0dip">
+        <ImageView android:id="@id/iv_status_bar" android:background="@android:color/transparent" android:layout_width="wrap_content" android:layout_height="1.0dip" />
+        <androidx.appcompat.widget.Toolbar android:id="@id/toolbar" android:background="?colorPrimary" android:layout_width="fill_parent" android:layout_height="59.1dp" android:minHeight="59.1dp" app:popupTheme="@style/AppTheme.PopupOverlay" />
+    </com.google.android.material.appbar.AppBarLayout>
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="45.5dp" android:layout_marginBottom="27.3dp">
+        <ImageView android:src="@mipmap/ic_launcher" android:layout_width="113.7dp" android:layout_height="113.7dp" />
+        <TextView android:textSize="17.3dp" android:textColor="@color/color_poem_title" android:id="@id/tv_about_version" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="18.2dp" android:text="版本" />
+    </LinearLayout>
+    <RelativeLayout android:id="@id/rl_about_thanks" android:paddingLeft="22.7dp" android:paddingRight="22.7dp" android:layout_width="fill_parent" android:layout_height="59.1dp">
+        <TextView android:textSize="22.7dp" android:textColor="@color/color_poem_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="致谢" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+        <TextView android:background="@mipmap/ic_jiantou_you" android:layout_width="10.5dp" android:layout_height="17.3dp" android:layout_marginRight="27.3dp" android:layout_marginBottom="22.7dp" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+    <ImageView android:background="@color/color_tablayout_divide" android:layout_width="fill_parent" android:layout_height="0.5dp" android:layout_marginLeft="18.2dp" />
+    <RelativeLayout android:id="@id/rl_about_user" android:paddingLeft="22.7dp" android:paddingRight="22.7dp" android:layout_width="fill_parent" android:layout_height="59.1dp">
+        <TextView android:textSize="22.7dp" android:textColor="@color/color_poem_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="用户协议" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+        <TextView android:background="@mipmap/ic_jiantou_you" android:layout_width="10.5dp" android:layout_height="17.3dp" android:layout_marginRight="27.3dp" android:layout_marginBottom="22.7dp" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+    <ImageView android:background="@color/color_tablayout_divide" android:layout_width="fill_parent" android:layout_height="0.5dp" android:layout_marginLeft="18.2dp" />
+    <RelativeLayout android:id="@id/rl_about_privacy" android:paddingLeft="22.7dp" android:paddingRight="22.7dp" android:layout_width="fill_parent" android:layout_height="59.1dp">
+        <TextView android:textSize="22.7dp" android:textColor="@color/color_poem_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="隐私协议" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+        <TextView android:background="@mipmap/ic_jiantou_you" android:layout_width="10.5dp" android:layout_height="17.3dp" android:layout_marginRight="27.3dp" android:layout_marginBottom="22.7dp" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+    <ImageView android:background="@color/color_tablayout_divide" android:layout_width="fill_parent" android:layout_height="0.5dp" android:layout_marginLeft="18.2dp" />
+    <RelativeLayout android:paddingLeft="22.7dp" android:paddingRight="22.7dp" android:layout_width="fill_parent" android:layout_height="59.1dp">
+        <TextView android:textSize="22.7dp" android:textColor="@color/color_poem_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="检查更新" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+        <TextView android:background="@mipmap/ic_jiantou_you" android:layout_width="10.5dp" android:layout_height="17.3dp" android:layout_marginRight="27.3dp" android:layout_marginBottom="22.7dp" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+    <ImageView android:background="@color/color_tablayout_divide" android:layout_width="fill_parent" android:layout_height="0.5dp" android:layout_marginLeft="18.2dp" />
+    <RelativeLayout android:id="@id/rl_about_feedback" android:paddingLeft="22.7dp" android:paddingRight="22.7dp" android:layout_width="fill_parent" android:layout_height="59.1dp">
+        <TextView android:textSize="22.7dp" android:textColor="@color/color_poem_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="问题反馈" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+        <TextView android:background="@mipmap/ic_jiantou_you" android:layout_width="10.5dp" android:layout_height="17.3dp" android:layout_marginRight="27.3dp" android:layout_marginBottom="22.7dp" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+    <ImageView android:background="@color/color_tablayout_divide" android:layout_width="fill_parent" android:layout_height="0.5dp" android:layout_marginLeft="18.2dp" />
+    <RelativeLayout android:id="@id/rl_about_oss" android:paddingLeft="22.7dp" android:paddingRight="22.7dp" android:layout_width="fill_parent" android:layout_height="59.1dp">
+        <TextView android:textSize="22.7dp" android:textColor="@color/color_poem_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="项目开源" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+        <TextView android:background="@mipmap/ic_jiantou_you" android:layout_width="10.5dp" android:layout_height="17.3dp" android:layout_marginRight="27.3dp" android:layout_marginBottom="22.7dp" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+    <ImageView android:background="@color/color_tablayout_divide" android:layout_width="fill_parent" android:layout_height="0.5dp" android:layout_marginLeft="18.2dp" />
+    <RelativeLayout android:id="@id/rl_about_home" android:paddingLeft="22.7dp" android:paddingRight="22.7dp" android:layout_width="fill_parent" android:layout_height="59.1dp">
+        <TextView android:textSize="22.7dp" android:textColor="@color/color_poem_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="项目主页" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+        <TextView android:background="@mipmap/ic_jiantou_you" android:layout_width="10.5dp" android:layout_height="17.3dp" android:layout_marginRight="27.3dp" android:layout_marginBottom="22.7dp" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+    <ImageView android:background="@color/color_tablayout_divide" android:layout_width="fill_parent" android:layout_height="0.5dp" android:layout_marginLeft="18.2dp" />
+    <TextView android:textSize="13.6dp" android:textColor="#9a948a" android:lineSpacingExtra="4.5dp" android:paddingLeft="22.7dp" android:paddingRight="22.7dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="18.2dp" android:layout_marginBottom="27.3dp" android:text="本项目基于原应用安装包反编译接手，仅用于学习研究与技术交流，代码按现状开源，不提供任何明示或默示担保。使用者须自行承担使用、编译、分发及由此产生的一切风险与后果；请勿将本项目用于商业用途或任何违法场景，相关责任由使用者自负。" />
+</LinearLayout>

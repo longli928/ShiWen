@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="7.3dp" android:layout_marginTop="4.5dp" android:layout_marginRight="7.3dp" android:layout_marginBottom="4.5dp"
+    android:background="@drawable/home_row_glass_pressable" android:paddingLeft="20.0dp" android:paddingTop="20.0dp" android:paddingRight="20.0dp" android:paddingBottom="20.0dp" android:addStatesFromChildren="true">
+        <app.zengpu.com.utilskit.widget.imageview.CircleImageView android:id="@id/iv_poem_author_header" android:layout_width="50.9dp" android:layout_height="50.9dp" android:layout_alignParentLeft="true" android:layout_alignParentTop="true" android:transitionName="@string/transition_string_author_header" />
+        <RelativeLayout android:id="@id/rl_poem" android:paddingLeft="12.7dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_toRightOf="@id/iv_poem_author_header" android:layout_alignParentTop="true">
+            <LinearLayout android:gravity="bottom" android:orientation="horizontal" android:id="@id/ll_poem_title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true">
+                <TextView android:textSize="20.0dp" android:textColor="@color/color_poem_title" android:id="@id/tv_poem_title" android:layout_width="0.0dip" android:layout_weight="1.0" android:layout_height="wrap_content" android:maxLines="1" android:ellipsize="none" android:includeFontPadding="false" android:transitionName="@string/transition_string_poem_name" />
+                <TextView android:textSize="15.5dp" android:textColor="@color/colorAccent" android:id="@id/tv_poem_author" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="9.1dp" android:layout_gravity="bottom" android:maxLines="1" android:ellipsize="end" android:transitionName="@string/transition_string_author_name" />
+            </LinearLayout>
+            <TextView android:textSize="19.1dp" android:textColor="@color/color_poem_content" android:id="@id/tv_poem_content" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.4dp" android:layout_marginRight="9.1dp" android:maxLines="1" android:ellipsize="none" android:layout_below="@id/ll_poem_title" />
+        </RelativeLayout>
+</RelativeLayout>

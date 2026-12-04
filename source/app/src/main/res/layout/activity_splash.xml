@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/rl_root" android:background="@color/color_FDFBF8" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/rl_logo" android:background="@drawable/shape_circle" android:layout_width="136.5dp" android:layout_height="136.5dp" android:layout_marginTop="113.7dp" android:layout_centerHorizontal="true">
+        <TextView android:id="@id/tv_title_v" android:background="@mipmap/ic_gsw_black" android:layout_width="95.5dp" android:layout_height="63.7dp" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <TextView android:textSize="13.6dp" android:textColor="@android:color/holo_red_light" android:id="@id/tv_date" android:background="@android:color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="45.5dp" android:layout_below="@id/rl_logo" android:layout_centerHorizontal="true" />
+    <app.zengpu.com.utilskit.widget.textView.VerticalTextView android:textSize="22.7dp" android:textColor="@color/color_poem_content" android:gravity="center" android:id="@id/tv_sentence" android:background="@android:color/transparent" android:paddingRight="20.5dp" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginBottom="22.7dp" android:layout_below="@id/tv_date" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" app:charSpacingExtra="6.8dp" app:lineSpacingExtra="18.2dp" app:showActionMenu="false" app:textLeftToRight="false" app:underLineText="false" />
+    <TextView android:textSize="9.1dp" android:textColor="@color/color_tablayout_divide" android:id="@id/tv_app_tip" android:background="@android:color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="22.7dp" android:layout_marginBottom="27.3dp" android:text="诗文APP" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" />
+</RelativeLayout>

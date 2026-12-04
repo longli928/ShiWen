@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingLeft="9.1dp" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="20.5dp" android:textColor="@color/color_poem_content" android:gravity="center|left" android:id="@id/tv_filter_item" android:background="@drawable/selector_filter_item_bg" android:paddingLeft="13.6dp" android:paddingTop="9.1dp" android:paddingRight="13.6dp" android:paddingBottom="9.1dp" android:textColorHighlight="@android:color/transparent" android:textIsSelectable="false" android:longClickable="false" android:layout_width="wrap_content" android:layout_height="fill_parent" />
+</LinearLayout>

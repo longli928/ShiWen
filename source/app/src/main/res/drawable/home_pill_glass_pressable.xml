@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 按压水纹与列表条目同源（home_glass_feedback），遮罩即胶囊本身，水纹从触点铺开。 -->
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="@color/home_glass_feedback">
+    <item android:drawable="@drawable/home_pill_glass" />
+    <item android:id="@android:id/mask">
+        <shape>
+            <corners android:radius="28dp" />
+            <solid android:color="@color/home_glass_cyan" />
+        </shape>
+    </item>
+</ripple>

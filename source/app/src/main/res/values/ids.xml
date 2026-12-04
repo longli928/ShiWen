@@ -1,0 +1,433 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="id" name="action_bar" />
+    
+    <item type="id" name="action_bar_container" />
+    
+    
+    
+    
+    <item type="id" name="action_clear_all" />
+    <item type="id" name="action_container" />
+    <item type="id" name="action_context_bar" />
+    <item type="id" name="action_divider" />
+    <item type="id" name="action_image" />
+    
+    
+    
+    
+    <item type="id" name="action_mode_close_button" />
+    <item type="id" name="action_search" />
+    <item type="id" name="action_text" />
+    <item type="id" name="actions" />
+    
+    <item type="id" name="alertTitle" />
+    <item type="id" name="alert_message" />
+    <item type="id" name="app_bar" />
+    <item type="id" name="appwidget_text0" />
+    <item type="id" name="appwidget_text_sign" />
+    <item type="id" name="appwidget_text_sign2" />
+    <item type="id" name="appwidget_text1" />
+    <item type="id" name="appwidget_text2" />
+    <item type="id" name="appwidget_text3" />
+    <item type="id" name="book_viewpager" />
+    <item type="id" name="btn_audio" />
+    <item type="id" name="btn_cancel" />
+    <item type="id" name="btn_go_1" />
+    <item type="id" name="btn_go_2" />
+    <item type="id" name="btn_go_3" />
+    <item type="id" name="btn_ok" />
+    <item type="id" name="btn_pause" />
+    <item type="id" name="btn_play" />
+    <item type="id" name="btn_save" />
+    <item type="id" name="btn_save_article" />
+    <item type="id" name="btn_save_poem" />
+    <item type="id" name="buttonPanel" />
+    <item type="id" name="checkbox" />
+    <item type="id" name="chronometer" />
+    
+    <item type="id" name="civ_header" />
+    
+    
+    <item type="id" name="container" />
+    <item type="id" name="content" />
+    
+    <item type="id" name="content_progressbar" />
+    <item type="id" name="controller" />
+    <item type="id" name="coordinator" />
+    <item type="id" name="custom" />
+    
+    <item type="id" name="cv_book" />
+    <item type="id" name="cv_book_chapter" />
+    <item type="id" name="cv_bottom_bar" />
+    <item type="id" name="cv_container" />
+    <item type="id" name="cv_cover" />
+    <item type="id" name="cv_hanzi_fanyi" />
+    <item type="id" name="cv_indicator" />
+    <item type="id" name="cv_view" />
+    <item type="id" name="decor_content_parent" />
+    
+    <item type="id" name="design_bottom_sheet" />
+    <item type="id" name="design_menu_item_action_area" />
+    <item type="id" name="design_menu_item_action_area_stub" />
+    <item type="id" name="design_menu_item_text" />
+    <item type="id" name="design_navigation_view" />
+    
+    <item type="id" name="easy_progress_bar" />
+    <item type="id" name="easy_progress_dialog_message" />
+    
+    <item type="id" name="et_search_content" />
+    
+    <item type="id" name="expand_collapse" />
+    <item type="id" name="expandable_text" />
+    
+    <item type="id" name="fab" />
+    
+    
+    
+    <item type="id" name="fab_expand_menu_button" />
+    <item type="id" name="fab_label" />
+    <item type="id" name="favorite_viewpager" />
+    
+    
+    <item type="id" name="gv_filter_items_1" />
+    <item type="id" name="gv_filter_items_2" />
+    <item type="id" name="gv_filter_items_3" />
+    <item type="id" name="gv_search_items" />
+    <item type="id" name="home" />
+    <item type="id" name="hsv_view" />
+    <item type="id" name="icon" />
+    
+    <item type="id" name="image" />
+    
+    <item type="id" name="info" />
+    
+    
+    <item type="id" name="iv_back" />
+    <item type="id" name="iv_bg" />
+    <item type="id" name="iv_book_pic" />
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    <item type="id" name="iv_poem_author_header" />
+    <item type="id" name="iv_status_bar" />
+    <item type="id" name="iv_statusbar" />
+    
+    
+    
+    
+    <item type="id" name="ll_book_item" />
+    <item type="id" name="ll_bottom_bar" />
+    <item type="id" name="ll_empty" />
+    <item type="id" name="ll_filter_1" />
+    <item type="id" name="ll_filter_2" />
+    <item type="id" name="ll_filter_3" />
+    <item type="id" name="ll_filter_group_1" />
+    <item type="id" name="ll_filter_group_2" />
+    <item type="id" name="ll_filter_group_3" />
+    <item type="id" name="ll_hanzi" />
+    
+    
+    <item type="id" name="ll_poem_more_h" />
+    <item type="id" name="ll_poem_more_v" />
+    <item type="id" name="ll_poem_title" />
+    <item type="id" name="ll_root_appwidget" />
+    <item type="id" name="ll_search" />
+    <item type="id" name="ll_setting_1" />
+    <item type="id" name="ll_setting_2" />
+    <item type="id" name="ll_setting_3" />
+    <item type="id" name="ll_setting_lock_sys" />
+    <item type="id" name="ll_setting_lock_theme" />
+    <item type="id" name="ll_setting_notify" />
+    <item type="id" name="ll_setting_sys" />
+    <item type="id" name="ll_setting_theme" />
+    <item type="id" name="ll_share_favorite" />
+    <item type="id" name="ll_sub_contaner" />
+    <item type="id" name="ll_text_color" />
+    <item type="id" name="ll_time_format" />
+    <item type="id" name="ll_tip_bottom" />
+    <item type="id" name="ll_toolbar" />
+    <item type="id" name="ll_vertical_setting" />
+    <item type="id" name="ll_widget_update" />
+    <item type="id" name="masked" />
+    <item type="id" name="message" />
+    <item type="id" name="mtrl_child_content_container" />
+    <item type="id" name="mtrl_internal_children_alpha_tag" />
+    <item type="id" name="nav_books" />
+    <item type="id" name="nav_dict" />
+    <item type="id" name="nav_donate" />
+    <item type="id" name="nav_favorities" />
+    <item type="id" name="nav_help" />
+    <item type="id" name="nav_lockscreen" />
+    <item type="id" name="nav_poems" />
+    <item type="id" name="nav_seting" />
+    
+    
+    <item type="id" name="notification_background" />
+    <item type="id" name="notification_main_column" />
+    <item type="id" name="notification_main_column_container" />
+    <item type="id" name="nsv_book_content" />
+    <item type="id" name="nsv_poem_content" />
+    
+    
+    <item type="id" name="poem_viewpager" />
+    
+    
+    <item type="id" name="pull_to_loading_progress" />
+    <item type="id" name="pull_to_loading_text" />
+    <item type="id" name="pull_to_refresh_progress" />
+    <item type="id" name="pull_to_refresh_text" />
+    
+    
+    <item type="id" name="rb_search_menu_book" />
+    <item type="id" name="rb_search_menu_hanzi" />
+    <item type="id" name="rb_search_menu_pinyin" />
+    <item type="id" name="rg_search_type_menu" />
+    <item type="id" name="right_icon" />
+    <item type="id" name="right_side" />
+    <item type="id" name="rl_audio_play" />
+    <item type="id" name="rl_author" />
+    <item type="id" name="rl_book_content" />
+    <item type="id" name="rl_book_view" />
+    
+    <item type="id" name="rl_chapter" />
+    <item type="id" name="rl_clear_cache" />
+    <item type="id" name="rl_content" />
+    <item type="id" name="rl_declaration" />
+    <item type="id" name="rl_fanyi" />
+    
+    <item type="id" name="rl_hanzi" />
+    
+    <item type="id" name="rl_indicator" />
+    <item type="id" name="rl_logo" />
+    <item type="id" name="rl_more" />
+    <item type="id" name="rl_poem" />
+    <item type="id" name="rl_poem_content" />
+    <item type="id" name="rl_poem_view" />
+    <item type="id" name="rl_root" />
+    <item type="id" name="rl_root_layout" />
+    <item type="id" name="rl_sentence" />
+    <item type="id" name="rl_setting_read" />
+    <item type="id" name="rl_setting_splash" />
+    <item type="id" name="rl_setting_sys_0" />
+    <item type="id" name="rl_setting_sys_1" />
+    <item type="id" name="rl_setting_sys_2" />
+    <item type="id" name="rl_setting_sys_3" />
+    <item type="id" name="rl_setting_widget" />
+    <item type="id" name="rl_shangxi" />
+    
+    <item type="id" name="rl_topbar" />
+    
+    <item type="id" name="rl_zhujie" />
+    <item type="id" name="rlnsv_list" />
+    <item type="id" name="rlrv_list" />
+    <item type="id" name="root" />
+    <item type="id" name="rv_chapter_list" />
+    <item type="id" name="rv_list" />
+    
+    
+    
+    
+    <item type="id" name="sb_bar" />
+    <item type="id" name="sc_switch" />
+    <item type="id" name="sc_switch_lock_screen" />
+    
+    <item type="id" name="sc_switch_show_time" />
+    
+    <item type="id" name="sc_switch_under_line" />
+    
+    
+    
+    <item type="id" name="scrollView" />
+    <item type="id" name="scv_cover" />
+    <item type="id" name="scv_root" />
+    <item type="id" name="search_badge" />
+    <item type="id" name="search_bar" />
+    <item type="id" name="search_button" />
+    <item type="id" name="search_close_btn" />
+    <item type="id" name="search_edit_frame" />
+    <item type="id" name="search_go_btn" />
+    <item type="id" name="search_mag_icon" />
+    <item type="id" name="search_plate" />
+    <item type="id" name="search_src_text" />
+    <item type="id" name="search_voice_btn" />
+    <item type="id" name="select_dialog_listview" />
+    
+    
+    <item type="id" name="snackbar_action" />
+    <item type="id" name="snackbar_text" />
+    <item type="id" name="spacer" />
+    
+    
+    <item type="id" name="submit_area" />
+    <item type="id" name="tabs" />
+    
+    
+    
+    <item type="id" name="text" />
+    
+    
+    
+    <item type="id" name="text_input_password_toggle" />
+    
+    
+    
+    
+    <item type="id" name="time" />
+    <item type="id" name="title" />
+    <item type="id" name="titleDividerNoCustom" />
+    <item type="id" name="title_template" />
+    <item type="id" name="toolbar" />
+    <item type="id" name="toolbar_layout" />
+    <item type="id" name="topPanel" />
+    <item type="id" name="touch_outside" />
+    
+    
+    
+    
+    
+    <item type="id" name="tv_about_version" />
+    
+    <item type="id" name="rl_about_user" />
+    <item type="id" name="tv_app_tip" />
+    <item type="id" name="tv_audio_load_tip" />
+    <item type="id" name="tv_author_h" />
+    <item type="id" name="tv_author_v" />
+    <item type="id" name="rl_about_privacy" />
+    <item type="id" name="rl_about_oss" />
+    <item type="id" name="rl_about_home" />
+    <item type="id" name="rl_about_thanks" />
+    <item type="id" name="rl_about_feedback" />
+    <item type="id" name="rl_ask" />
+    <item type="id" name="tv_ask" />
+    
+    <item type="id" name="wv_doc_content" />
+    <item type="id" name="tv_book_author" />
+    <item type="id" name="tv_book_content" />
+    <item type="id" name="tv_book_fanyi" />
+    <item type="id" name="tv_book_name" />
+    <item type="id" name="tv_book_page" />
+    <item type="id" name="tv_book_shangxi" />
+    <item type="id" name="tv_book_title" />
+    <item type="id" name="tv_book_title_inVisible" />
+    <item type="id" name="tv_book_title_small" />
+    <item type="id" name="tv_book_view_author" />
+    <item type="id" name="tv_book_view_content" />
+    <item type="id" name="tv_book_view_title" />
+    <item type="id" name="tv_book_zhujie" />
+    <item type="id" name="tv_bottom_tip" />
+    <item type="id" name="tv_cache" />
+    <item type="id" name="tv_cancel" />
+    <item type="id" name="tv_chapter" />
+    
+    <item type="id" name="tv_content" />
+    
+    
+    <item type="id" name="tv_date" />
+    <item type="id" name="tv_drag_tip" />
+    
+    <item type="id" name="tv_empty" />
+    <item type="id" name="tv_fanyi" />
+    <item type="id" name="tv_favorite" />
+    <item type="id" name="tv_filter_1" />
+    <item type="id" name="tv_filter_1_result" />
+    <item type="id" name="tv_filter_2" />
+    <item type="id" name="tv_filter_2_result" />
+    <item type="id" name="tv_filter_3" />
+    <item type="id" name="tv_filter_3_result" />
+    <item type="id" name="tv_filter_item" />
+    
+    
+    
+    <item type="id" name="tv_hanzi" />
+    <item type="id" name="tv_hanzi_bushou" />
+    <item type="id" name="tv_hanzi_pinyin" />
+    
+    <item type="id" name="tv_indicator_0" />
+    <item type="id" name="tv_indicator_1" />
+    <item type="id" name="tv_indicator_2" />
+    <item type="id" name="tv_indicator_3" />
+    <item type="id" name="tv_indicator_4" />
+    
+    <item type="id" name="tv_lock_status" />
+    
+    <item type="id" name="tv_logo" />
+    <item type="id" name="tv_msg" />
+    <item type="id" name="tv_ok" />
+    
+    <item type="id" name="tv_poem_author" />
+    <item type="id" name="tv_poem_content" />
+    <item type="id" name="tv_poem_fanyi" />
+    <item type="id" name="tv_poem_page" />
+    <item type="id" name="tv_poem_shangxi" />
+    <item type="id" name="tv_poem_title" />
+    <item type="id" name="tv_poem_title_big" />
+    <item type="id" name="tv_poem_title_invisible" />
+    <item type="id" name="tv_poem_title_small" />
+    <item type="id" name="tv_poem_view_author" />
+    <item type="id" name="tv_poem_view_content" />
+    <item type="id" name="tv_poem_view_title" />
+    <item type="id" name="tv_poem_zhujie" />
+    
+    
+    <item type="id" name="tv_sentence" />
+    <item type="id" name="tv_sentence_author" />
+    <item type="id" name="tv_sentence_content" />
+    <item type="id" name="tv_sentence_h" />
+    <item type="id" name="tv_sentence_title" />
+    <item type="id" name="tv_sentence_v" />
+    <item type="id" name="tv_setting_read" />
+    <item type="id" name="tv_setting_widget" />
+    <item type="id" name="tv_setting_splash" />
+    <item type="id" name="tv_splash_poem_on" />
+    <item type="id" name="tv_splash_poem_off" />
+    <item type="id" name="tv_splash_date_solar" />
+    <item type="id" name="tv_splash_date_lunar" />
+    <item type="id" name="tv_shangxi" />
+    <item type="id" name="tv_share" />
+    
+    <item type="id" name="tv_tap_mode_edge" />
+    <item type="id" name="tv_tap_mode_scroll" />
+    <item type="id" name="tv_text_char_spacing_big" />
+    <item type="id" name="tv_text_char_spacing_normal" />
+    <item type="id" name="tv_text_char_spacing_small" />
+    <item type="id" name="tv_text_color" />
+    <item type="id" name="tv_text_horizontal" />
+    <item type="id" name="tv_text_line_spacing_big" />
+    <item type="id" name="tv_text_line_spacing_normal" />
+    <item type="id" name="tv_text_line_spacing_small" />
+    <item type="id" name="tv_text_ltr" />
+    <item type="id" name="tv_text_rtl" />
+    <item type="id" name="tv_text_size_big" />
+    <item type="id" name="tv_text_size_huge" />
+    <item type="id" name="tv_text_size_normal" />
+    <item type="id" name="tv_text_size_small" />
+    <item type="id" name="tv_text_vertical" />
+    <item type="id" name="tv_time_format_digital" />
+    <item type="id" name="tv_time_format_hanzi" />
+    
+    <item type="id" name="tv_title" />
+    <item type="id" name="tv_title_h" />
+    <item type="id" name="tv_title_v" />
+    <item type="id" name="tv_top_tip" />
+    <item type="id" name="tv_unlock_b2t" />
+    <item type="id" name="tv_unlock_l2r" />
+    <item type="id" name="tv_unlock_tip" />
+    
+    
+    
+    <item type="id" name="tv_zhujie" />
+    
+    
+    <item type="id" name="visible" />
+</resources>

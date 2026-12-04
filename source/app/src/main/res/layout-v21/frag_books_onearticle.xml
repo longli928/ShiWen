@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/color_content_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <app.errang.com.poems.widget.RefreshAndLoadNestedScrollView android:id="@id/rlnsv_list" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <androidx.core.widget.NestedScrollView android:id="@id/nsv_book_content" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior">
+            <RelativeLayout android:padding="13.6dp" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <TextView android:textSize="22.7dp" android:textColor="@color/color_poem_title" android:gravity="center_horizontal" android:id="@id/tv_book_view_title" android:paddingLeft="68.2dp" android:paddingRight="68.2dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="45.5dp" android:singleLine="false" android:maxLength="8" android:layout_alignParentTop="true" android:transitionName="@string/transition_string_poem_name" />
+                <TextView android:textSize="18.2dp" android:textColor="@color/colorAccent" android:gravity="center_horizontal" android:id="@id/tv_book_view_author" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="45.5dp" android:layout_below="@id/tv_book_view_title" android:layout_centerHorizontal="true" android:transitionName="@string/transition_string_author_name" />
+                <app.zengpu.com.utilskit.widget.textView.SelectableTextView android:textSize="22.7dp" android:textColor="@color/color_poem_content" android:id="@id/tv_book_view_content" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="45.5dp" android:layout_marginTop="45.5dp" android:layout_marginRight="45.5dp" android:layout_marginBottom="22.7dp" android:minLines="8" android:layout_below="@id/tv_book_view_author" android:layout_centerHorizontal="true" android:lineSpacingMultiplier="1.5" />
+            </RelativeLayout>
+        </androidx.core.widget.NestedScrollView>
+    </app.errang.com.poems.widget.RefreshAndLoadNestedScrollView>
+</RelativeLayout>

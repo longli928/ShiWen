@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    
+    
+    
+    
+    
+    
+    
+    <dimen name="default_slider_bar_height">4.0dip</dimen>
+    <dimen name="default_slider_handler_radius">10.0dip</dimen>
+    <dimen name="default_slider_height">36.0dip</dimen>
+    <dimen name="default_slider_margin">24.0dip</dimen>
+    <dimen name="default_slider_margin_btw_title">20.0dip</dimen>
+    <dimen name="fab_actions_spacing">16.0dip</dimen>
+    <dimen name="fab_icon_size">24.0dip</dimen>
+    <dimen name="fab_labels_margin">8.0dip</dimen>
+    <dimen name="fab_margin">8.0dip</dimen>
+    <dimen name="fab_plus_icon_size">14.0dip</dimen>
+    <dimen name="fab_plus_icon_stroke">2.0dip</dimen>
+    <dimen name="fab_shadow_offset">3.0dip</dimen>
+    <dimen name="fab_shadow_radius">9.0dip</dimen>
+    <dimen name="fab_size_mini">40.0dip</dimen>
+    <dimen name="fab_size_normal">56.0dip</dimen>
+    <dimen name="fab_stroke_width">1.0dip</dimen>
+    
+    <dimen name="mtrl_textinput_box_bottom_offset">3.0dip</dimen>
+    <dimen name="mtrl_textinput_box_padding_end">12.0dip</dimen>
+    
+    
+    
+    <dimen name="widget_margin">0.0dip</dimen>
+</resources>

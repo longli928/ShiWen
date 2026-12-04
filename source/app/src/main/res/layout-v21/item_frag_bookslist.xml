@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:id="@id/cv_book" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="9.1dp" android:layout_marginTop="9.1dp" android:layout_marginRight="9.1dp" android:layout_marginBottom="4.5dp" app:cardElevation="2.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:id="@id/ll_book_item" android:background="@drawable/selector_item_bg" android:paddingLeft="18.2dp" android:paddingTop="22.7dp" android:paddingRight="18.2dp" android:paddingBottom="22.7dp" android:addStatesFromChildren="true" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/iv_book_pic" android:layout_width="66.9dp" android:layout_height="95.5dp" android:tint="@color/color_26CEAD53" />
+        <RelativeLayout android:orientation="vertical" android:paddingLeft="18.2dp" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="22.7dp" android:textColor="@color/color_poem_title" android:id="@id/tv_book_name" android:paddingLeft="9.1dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="忆秦娥" android:layout_alignParentTop="true" android:transitionName="@string/transition_string_poem_name" />
+            <TextView android:textSize="18.2dp" android:textColor="@color/colorAccent" android:id="@id/tv_book_author" android:paddingLeft="9.1dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="毛泽东" android:layout_toRightOf="@id/tv_book_name" android:layout_alignBaseline="@id/tv_book_name" android:layout_alignParentTop="true" android:transitionName="@string/transition_string_author_name" />
+            <TextView android:textSize="19.1dp" android:textColor="@color/color_poem_content" android:ellipsize="end" android:id="@id/tv_book_content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="9.1dp" android:layout_marginTop="13.6dp" android:layout_marginRight="9.1dp" android:maxLines="3" android:singleLine="false" android:layout_below="@id/tv_book_name" android:lineSpacingMultiplier="1.5" />
+        </RelativeLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

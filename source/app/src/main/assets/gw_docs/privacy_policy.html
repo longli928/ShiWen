@@ -1,0 +1,85 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><style>@font-face{font-family:'LXGWNeoZhiSong';src:url('file:///android_asset/fonts/LXGWNeoZhiSong.ttf');}
+*{box-sizing:border-box;}
+body.day{background:#FDFBF8;color:#3B3A36;--line:#E5DFD3;--th:#F5EFE4;--accent:#A8814D;--meta:#9A948A;}
+body.night{background:#000000;color:#B9B9B9;--line:#3A3A3A;--th:#1E1E1E;--accent:#8C7A55;--meta:#7A7A7A;}
+body{font-family:'LXGWNeoZhiSong',serif;margin:0;padding:18px 18px 42px;font-size:16px;}
+h1{font-size:1.4em;text-align:center;margin:.2em 0 .5em;font-weight:bold;}
+h2{font-size:1.13em;border-left:4px solid var(--accent);padding-left:10px;margin:1.5em 0 .55em;}
+h3{font-size:1.02em;margin:1em 0 .4em;}
+p{line-height:1.8;margin:.5em 0;}
+.meta{text-align:center;color:var(--meta);font-size:.92em;margin:.15em 0;}
+table{border-collapse:collapse;width:100%;margin:.8em 0;font-size:.94em;}
+th,td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top;line-height:1.6;}
+th{background:var(--th);font-weight:bold;}
+hr{border:none;border-top:1px solid var(--line);margin:1.5em 0;}
+ol,ul{padding-left:1.6em;margin:.45em 0;}
+li{line-height:1.75;margin:.28em 0;}
+a{color:var(--accent);text-decoration:none;}</style></head><body class="$THEME$">
+<h1>诗文 · 隐私政策</h1>
+<p class="meta">生效日期：自发布起即日生效</p>
+<p class="meta">最后更新日期：2026-12-03</p>
+<p>我们非常重视您的个人信息与隐私。本政策说明《诗文》客户端（下称"本应用"）访问的网络服务、申请的权限及用途、收集的数据及其处理方式。<b>使用本应用即表示您已阅读并同意本政策。</b></p>
+<hr>
+<h2>一、应用访问的网络服务</h2>
+<p>本应用仅连接以下服务，全部采用加密传输：</p>
+<table>
+<thead><tr><th>服务</th><th>地址</th><th>用途</th></tr></thead><tbody>
+<tr><td>ChinesePoetry 诗词数据服务</td><td>www.chinesepoetry.space</td><td>诗词/古文/典籍内容的浏览、搜索、详情；登录注册、云端收藏、阅读历史、AI 译文/赏析/注解</td></tr>
+<tr><td>自建 AI 功能接口</td><td>shiwen.longli.cc.cd</td><td>AI 译文/注解/赏析/问 AI 的生成与备用通道（主接口不可用时自动切换，仅传输所问诗文与问题文本）</td></tr>
+<tr><td>头像图床</td><td>aapi.helioho.st / mtbed.netsons.org</td><td>登录后上传用户头像（主备双站自动切换）</td></tr>
+<tr><td>今日诗词服务</td><td>v1.jinrishici.com</td><td>开屏页、桌面小部件、锁屏页面的每日诗句获取</td></tr>
+<tr><td>作者头像图片 CDN</td><td>oss.guwendao.net</td><td>列表与详情页加载作者头像图片</td></tr>
+</tbody></table>
+<h2>二、应用申请的权限及用途</h2>
+<p>本应用在安装包（com.ShiWen，v1.1.0-v322）中声明的全部权限如下，未列出即为未申请：</p>
+<table>
+<thead><tr><th>权限</th><th>用途</th><th>申请时机</th></tr></thead><tbody>
+<tr><td>网络（INTERNET）</td><td>访问上述网络服务</td><td>安装即授予</td></tr>
+<tr><td>网络状态（ACCESS_NETWORK_STATE）</td><td>判断网络可用性以加载图片与内容</td><td>安装即授予</td></tr>
+<tr><td>WiFi 状态（ACCESS_WIFI_STATE）</td><td>诗笺锁屏界面显示 WiFi 状态图标</td><td>安装即授予</td></tr>
+<tr><td>开机启动（RECEIVE_BOOT_COMPLETED）</td><td>开机、日期变更、存储挂载等系统事件后恢复诗笺锁屏的运行</td><td>安装即授予</td></tr>
+<tr><td>通知（POST_NOTIFICATIONS）</td><td>发送「锁屏显示」通知，作为灭屏时拉起锁屏页的通道；被拒绝时改用悬浮窗兜底</td><td>Android 13 及以上首次使用诗笺锁屏时</td></tr>
+<tr><td>全屏通知（USE_FULL_SCREEN_INTENT）</td><td>灭屏状态下通过全屏通知直接展示诗文锁屏页（仅用于锁屏显示，不做广告或推广）</td><td>安装即授予，仅锁屏功能调用</td></tr>
+<tr><td>悬浮窗（SYSTEM_ALERT_WINDOW）</td><td>诗笺锁屏的保活悬浮窗，防止锁屏服务被系统清理（全屏通知不可用时也用它拉起）</td><td>使用诗笺锁屏功能时，在系统设置中手动允许</td></tr>
+<tr><td>存储（写入 WRITE / 读取 READ）</td><td>保存分享海报到相册目录；缓存与读取锁屏壁纸；图片缓存的管理与清理；导出收藏文本</td><td>Android 12 及以下首次使用海报保存等涉存储功能时，Android 13 及以上走系统相册/文件接口</td></tr>
+<tr><td>震动（VIBRATE）</td><td>锁屏摇一摇换句、正文长按选字的震动反馈</td><td>安装即授予</td></tr>
+</tbody></table>
+<p>本应用<b>不申请</b>定位、相机、麦克风、通讯录、短信、通话记录、日历、身体传感器、读取已安装应用列表（QUERY_ALL_PACKAGES）、通知使用权（NotificationListener）等权限；头像拍照/选图由系统相机与系统图片选择器完成，本应用只接收所选图片。</p>
+<h2>三、应用收集的用户数据</h2>
+<h3>1. 仅在您注册/登录后收集</h3>
+<ul>
+<li><b>账号信息</b>：邮箱地址（作为账号）、密码（仅用于鉴权，不明文存储于本机之外）</li>
+<li><b>个人资料</b>：昵称、头像图片（可自行修改与上传）</li>
+<li><b>云端数据</b>：您主动加入的云端收藏；阅读历史（登录状态下自动上报，用于多端同步）</li>
+<li><b>AI 功能内容</b>：您使用 AI 译文/赏析/注解/问 AI 时，对应诗文内容与所提问题会发送至上述数据服务或自建 AI 功能接口生成结果（主接口不可用时自动改用自建接口）</li>
+</ul>
+<h3>2. 保存在本机、不上传的数据</h3>
+<ul>
+<li>阅读偏好（夜间模式、字号、行距、切换章节方式、开屏设置等）</li>
+<li>本地收藏与本地诗文收藏（存于应用本地数据库）</li>
+<li>搜索历史、浏览产生的图片缓存（可在「系统设置-清理缓存」一键清除）</li>
+</ul>
+<h3>3. 不收集的数据</h3>
+<ul>
+<li>不收集设备识别符（IMEI/Android ID/MAC 等）、通讯录、短信、位置信息、剪贴板内容、应用列表</li>
+<li>不含任何第三方统计、广告、推送 SDK</li>
+<li>未登录状态下，除上述网络服务正常请求外不产生任何与身份关联的数据</li>
+</ul>
+<h2>四、其它</h2>
+<ul>
+<li><b>数据存储</b>：本地数据存于应用私有目录，卸载即清除；云端数据存于您注册的账号下</li>
+<li><b>数据删除</b>：您可在「我的收藏」中删除单条云端收藏或清空全部云端收藏；退出登录即停止云端同步；卸载应用即删除全部本地数据</li>
+<li><b>内容来源</b>：本应用诗词内容来自公开互联网资料与开源数据集（chinese-poetry，MIT 协议），观点仅代表原作者</li>
+<li><b>未成年人</b>：本应用不面向未成年人收集个人信息</li>
+<li><b>权限可拒绝</b>：您可随时在系统设置中关闭存储、悬浮窗等权限，除对应功能（海报保存、锁屏保活）不可用外，其余功能不受影响</li>
+</ul>
+<h2>五、隐私政策的调整与生效</h2>
+<ul>
+<li>本政策如有调整，将在应用内更新并通过版本发布说明告知</li>
+<li>调整后的政策自发布页面展示的<b>生效日期</b>起生效</li>
+<li>若您不同意调整后的政策，请停止使用并卸载本应用</li>
+</ul>
+<hr>
+<p>如有疑问，请通过应用发布渠道反馈。</p>
+<p><i>本政策最后更新日期：2026-12-03（v1.1.0-v322）</i></p>
+</body></html>

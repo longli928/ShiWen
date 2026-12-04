@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="22.7dp" android:textColor="@color/color_poem_title" android:gravity="center" android:id="@id/tv_empty" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="空空如也" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_list" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="9.1dp" android:layout_marginBottom="9.1dp" />
+</RelativeLayout>

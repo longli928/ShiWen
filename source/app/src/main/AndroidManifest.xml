@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW"/>
+    <uses-permission android:name="android.permission.USE_FULL_SCREEN_INTENT"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+
+    <application
+        android:allowBackup="true"
+        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:name="app.errang.com.poems.app.MyApplication"
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme">
+
+        <uses-library android:name="org.apache.http.legacy" android:required="false"/>
+        <meta-data android:name="android.max_aspect" android:value="2.2"/>
+
+        <activity android:name="app.errang.com.poems.main.activity.SplashActivity" android:screenOrientation="portrait" android:theme="@style/splashStyle">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+            <meta-data android:name="android.notch_support" android:value="true"/>
+        </activity>
+        <activity android:name="app.errang.com.poems.main.activity.IndicatorActivity" android:screenOrientation="portrait" android:theme="@style/AppTheme.NoActionBar.StatusBarTransparent"/>
+        <activity android:label="@string/app_name" android:launchMode="singleTask" android:name="app.errang.com.poems.main.activity.MainActivity" android:screenOrientation="portrait" android:theme="@style/AppTheme.NoActionBar.StatusBarTransparent"/>
+        <activity android:name="app.errang.com.poems.main.activity.FilterActivity" android:screenOrientation="portrait" android:theme="@style/AppTheme.NoActionBar.StatusBarTransparent"/>
+        <activity android:name="app.errang.com.poems.main.activity.SearchActivity" android:screenOrientation="portrait" android:theme="@style/AppTheme.NoActionBar.StatusBarTransparent"/>
+        <activity android:name="app.errang.com.poems.poems.activity.PoemDetailActivity" android:screenOrientation="portrait" android:theme="@style/AppTheme.NoActionBar.StatusBarTransparent"/>
+        <activity android:name="app.errang.com.poems.poems.activity.PoemDetailVerticalActivity" android:screenOrientation="portrait" android:theme="@style/AppTheme.NoActionBar.StatusBarTransparent"/>
+        <activity android:name="app.errang.com.poems.poems.activity.PoemdetailHorienActivity" android:screenOrientation="portrait" android:theme="@style/AppTheme.NoActionBar.StatusBarTransparent"/>
+        <activity android:name="app.errang.com.poems.books.activity.BookDetailActivity" android:screenOrientation="portrait" android:theme="@style/AppTheme.NoActionBar.StatusBarTransparent"/>
+        <activity android:name="app.errang.com.poems.books.activity.BookDetailVerticalActivity" android:screenOrientation="portrait" android:theme="@style/AppTheme.NoActionBar.StatusBarTransparent"/>
+        <activity android:name="app.errang.com.poems.books.activity.BookDetailHorienActivity" android:screenOrientation="portrait" android:theme="@style/AppTheme.NoActionBar.StatusBarTransparent"/>
+        <activity android:name="app.errang.com.poems.main.activity.FavoriteActivity" android:screenOrientation="portrait" android:theme="@style/AppTheme.NoActionBar.StatusBarTransparent"/>
+        <activity android:name="app.errang.com.poems.main.activity.DictionaryActivity" android:screenOrientation="portrait" android:theme="@style/AppTheme.NoActionBar.StatusBarTransparent" android:windowSoftInputMode="adjustResize"/>
+        <activity android:launchMode="singleTask" android:name="app.errang.com.poems.main.activity.SettingSystemActivity" android:screenOrientation="portrait" android:theme="@style/AppTheme.NoActionBar.StatusBarTransparent"/>
+        <activity android:launchMode="singleTask" android:name="app.errang.com.poems.main.activity.SettingReadActivity" android:screenOrientation="portrait" android:theme="@style/AppTheme.NoActionBar.StatusBarTransparent"/>
+        <activity android:launchMode="singleTask" android:name="app.errang.com.poems.main.activity.SettingWidgetActivity" android:screenOrientation="portrait" android:theme="@style/AppTheme.NoActionBar.StatusBarTransparent"/>
+        <activity android:name="app.errang.com.poems.gateway.SettingSplashActivity" android:screenOrientation="portrait" android:theme="@style/AppTheme.NoActionBar.StatusBarTransparent"/>
+        <activity android:name="app.errang.com.poems.gateway.SettingAboutActivity" android:screenOrientation="portrait" android:theme="@style/AppTheme.NoActionBar.StatusBarTransparent"/>
+        <activity android:name="app.errang.com.poems.gateway.AgreementActivity" android:screenOrientation="portrait" android:theme="@style/AppTheme.NoActionBar.StatusBarTransparent"/>
+        <activity android:name="app.errang.com.poems.gateway.LoginActivity" android:screenOrientation="portrait" android:theme="@style/AppTheme.NoActionBar.StatusBarTransparent" android:windowSoftInputMode="adjustResize"/>
+        <activity android:name="app.errang.com.poems.gateway.AvatarCropActivity" android:screenOrientation="portrait" android:theme="@style/AppTheme.NoActionBar.StatusBarTransparent"/>
+        <activity android:name="app.errang.com.poems.gateway.AskActivity" android:screenOrientation="portrait" android:theme="@style/AppTheme.NoActionBar.StatusBarTransparent" android:windowSoftInputMode="adjustResize"/>
+        <activity android:name="app.errang.com.poems.gateway.PhraseResultActivity" android:screenOrientation="portrait" android:theme="@style/AppTheme.NoActionBar.StatusBarTransparent" android:windowSoftInputMode="adjustResize"/>
+        <!-- v189 按原稿重写在线搜索：SearchAiActivity 已删除，无需注册 -->
+        <activity android:name="app.errang.com.poems.gateway.FavoriteExportActivity" android:screenOrientation="portrait" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <activity android:name="app.errang.com.poems.gateway.PosterActivity" android:screenOrientation="portrait" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <activity android:name="app.errang.com.poems.donate.DonateActivity" android:screenOrientation="portrait" android:theme="@style/AppTheme.NoActionBar.StatusBarTransparent"/>
+
+        <receiver android:exported="false" android:icon="@mipmap/ic_widget_preview_v" android:label="诗句竖排" android:name="app.errang.com.poems.appwidget.PoemsAppWidgetVertical">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/poems_app_widget_info_v"/>
+        </receiver>
+        <receiver android:exported="false" android:icon="@mipmap/ic_widget_preview_h" android:label="诗句横排" android:name="app.errang.com.poems.appwidget.PoemsAppWidgetHorizontal">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/poems_app_widget_info_h"/>
+        </receiver>
+        <service android:exported="false" android:name="app.errang.com.poems.appwidget.PoemsAppWidgetService"/>
+        <service android:name="app.errang.com.poems.appwidget.PoemsAppWidgetJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+
+        <provider android:authorities="com.ShiWen.fileProvider" android:exported="false" android:grantUriPermissions="true" android:name="app.errang.com.poems.app.provider.MyProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/file_paths"/>
+        </provider>
+
+        <activity android:autoRemoveFromRecents="true" android:excludeFromRecents="true" android:launchMode="singleInstance" android:name="app.errang.com.poems.screenlocker.activity.KeepAppAliveActivity" android:theme="@style/AppTheme.NoActionBar.Trans"/>
+        <activity android:autoRemoveFromRecents="true" android:excludeFromRecents="true" android:launchMode="singleInstance" android:name="app.errang.com.poems.screenlocker.activity.ScreenLockerActivity" android:screenOrientation="portrait" android:showOnLockScreen="true" android:theme="@style/AppTheme.NoActionBar.ScreenLock">
+            <meta-data android:name="android.notch_support" android:value="true"/>
+        </activity>
+        <activity android:name="app.errang.com.poems.screenlocker.activity.LockScreenSettingActivity" android:screenOrientation="portrait" android:theme="@style/AppTheme.NoActionBar.StatusBarTransparent"/>
+        <service android:name="app.errang.com.poems.screenlocker.service.NotificationMonitor" android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
+            <intent-filter>
+                <action android:name="android.service.notification.NotificationListenerService"/>
+            </intent-filter>
+        </service>
+        <service android:name="app.errang.com.poems.screenlocker.service.ScreenLockService" android:process=":ScreenLockService">
+            <intent-filter>
+                <action android:name="com.errang.app.poemscreenlocker.ScreenLockService"/>
+            </intent-filter>
+        </service>
+        <service android:name="app.errang.com.poems.screenlocker.service.ScreenLockJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <receiver android:name="app.errang.com.poems.screenlocker.receiver.AlarmReceiver"/>
+        <receiver android:name="app.errang.com.poems.screenlocker.receiver.BootReceiver">
+            <intent-filter android:priority="1000">
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+                <action android:name="android.intent.action.USER_PRESENT"/>
+                <category android:name="android.intent.category.HOME"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="android.intent.action.DATE_CHANGED"/>
+                <action android:name="RestartSerivcesForSystemEventReceiver"/>
+                <action android:name="android.intent.action.MEDIA_MOUNTED"/>
+                <action android:name="android.intent.action.MEDIA_UNMOUNTED"/>
+                <action android:name="android.intent.action.MEDIA_EJECT"/>
+                <data android:scheme="file"/>
+            </intent-filter>
+        </receiver>
+
+        <activity android:name="com.errang.rximagepicker.ImageGridActivity" android:screenOrientation="portrait" android:theme="@style/AppTheme.NoActionBar.StatusBarTransparent"/>
+        <activity android:name="com.errang.rximagepicker.ImagePreviewActivity" android:screenOrientation="portrait" android:theme="@style/AppTheme.NoActionBar.StatusBarTransparent"/>
+        <activity android:name="com.errang.rximagepicker.Image1FolderListActivity" android:screenOrientation="portrait" android:theme="@style/AppTheme.NoActionBar.StatusBarTransparent"/>
+        <activity android:name="com.errang.rximagepicker.Image1GridActivity" android:screenOrientation="portrait" android:theme="@style/AppTheme.NoActionBar.StatusBarTransparent"/>
+        <activity android:name="com.errang.rximagepicker.Image1PreviewActivity" android:screenOrientation="portrait" android:theme="@style/AppTheme.NoActionBar.StatusBarTransparent"/>
+        <activity android:name="com.errang.rximagepicker.Image1CropActivity" android:screenOrientation="portrait" android:theme="@style/AppTheme.NoActionBar.StatusBarTransparent"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.errang.rximagepicker.ImageCameraActivity" android:screenOrientation="portrait" android:theme="@style/AppTheme.NoActionBar.transparent"/>
+        <activity android:name="com.errang.rximagepicker.VideoFolderListActivity" android:screenOrientation="portrait" android:theme="@style/AppTheme.NoActionBar.StatusBarTransparent"/>
+        <activity android:name="com.errang.rximagepicker.VideoGridActivity" android:screenOrientation="portrait" android:theme="@style/AppTheme.NoActionBar.StatusBarTransparent"/>
+
+    </application>
+</manifest>

@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.AppBarLayout android:theme="@style/AppTheme.AppBarOverlay" android:id="@id/app_bar" android:layout_width="fill_parent" android:layout_height="wrap_content" app:elevation="2.0dip">
+        <ImageView android:id="@id/iv_status_bar" android:background="@android:color/transparent" android:layout_width="wrap_content" android:layout_height="1.0dip" />
+        <androidx.appcompat.widget.Toolbar android:id="@id/toolbar" android:background="?colorPrimary" android:layout_width="fill_parent" android:layout_height="59.1dp" android:minHeight="59.1dp" app:popupTheme="@style/AppTheme.PopupOverlay" />
+    </com.google.android.material.appbar.AppBarLayout>
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="113.7dp">
+        <androidx.appcompat.widget.SwitchCompat android:id="@id/sc_switch_lock_screen" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:textSize="22.7dp" android:textColor="@color/color_poem_title" android:id="@id/tv_lock_status" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="18.2dp" android:text="锁屏已关闭" />
+    </LinearLayout>
+    <ScrollView android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="fill_parent" android:overScrollMode="never">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:animateLayoutChanges="true">
+            <LinearLayout android:gravity="center" android:id="@id/ll_setting_notify" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="18.2dp">
+                <TextView android:textSize="20.5dp" android:textColor="@color/color_poem_content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="特别声明" />
+                <Space android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_weight="1.0" />
+                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" app:srcCompat="@drawable/ic_navigate_next_black_24dp" />
+            </LinearLayout>
+            <ImageView android:background="@color/color_tablayout_divide" android:layout_width="fill_parent" android:layout_height="0.5dp" android:layout_marginLeft="18.2dp" />
+            <LinearLayout android:gravity="center" android:id="@id/ll_setting_lock_sys" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="18.2dp">
+                <TextView android:textSize="20.5dp" android:textColor="@color/color_poem_content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="锁屏系统设置" />
+                <TextView android:textSize="15.9dp" android:textColor="@android:color/holo_red_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="（重要）" />
+                <Space android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_weight="1.0" />
+                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" app:srcCompat="@drawable/ic_navigate_next_black_24dp" />
+            </LinearLayout>
+            <ImageView android:background="@color/color_tablayout_divide" android:layout_width="fill_parent" android:layout_height="0.5dp" android:layout_marginLeft="18.2dp" />
+            <LinearLayout android:orientation="vertical" android:id="@id/ll_setting_sys" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="36.4dp">
+                <RelativeLayout android:id="@id/rl_setting_sys_0" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="4.5dp">
+                    <TextView android:textSize="13.6dp" android:gravity="center|right" android:paddingRight="9.1dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="去添加" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+                    <LinearLayout android:orientation="vertical" android:paddingTop="4.5dp" android:paddingRight="91.0dp" android:paddingBottom="4.5dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_centerVertical="true">
+                        <TextView android:textSize="18.2dp" android:textColor="@android:color/holo_red_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="添加桌面小部件（必须）" />
+                        <TextView android:textSize="15.9dp" android:textColor="@color/color_poem_content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="9.1dp" android:text="@string/lock_screen_tip_0" />
+                    </LinearLayout>
+                </RelativeLayout>
+                <ImageView android:background="@color/color_tablayout_divide" android:layout_width="fill_parent" android:layout_height="0.5dp" />
+                <RelativeLayout android:id="@id/rl_setting_sys_1" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="4.5dp">
+                    <TextView android:textSize="13.6dp" android:gravity="center|right" android:id="@id/btn_go_1" android:paddingRight="9.1dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="去开启" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+                    <LinearLayout android:orientation="vertical" android:id="@id/ll_setting_1" android:paddingTop="4.5dp" android:paddingRight="91.0dp" android:paddingBottom="4.5dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_centerVertical="true">
+                        <TextView android:textSize="18.2dp" android:textColor="@android:color/holo_red_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="开启锁屏显示权限（必须）" />
+                        <TextView android:textSize="15.9dp" android:textColor="@color/color_poem_content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="9.1dp" android:text="@string/primary_enter_tip_1" />
+                    </LinearLayout>
+                </RelativeLayout>
+                <ImageView android:background="@color/color_tablayout_divide" android:layout_width="fill_parent" android:layout_height="0.5dp" />
+                <RelativeLayout android:id="@id/rl_setting_sys_2" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="4.5dp">
+                    <TextView android:textSize="13.6dp" android:gravity="center|right" android:id="@id/btn_go_2" android:paddingRight="9.1dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="去设置" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+                    <LinearLayout android:orientation="vertical" android:id="@id/ll_setting_2" android:paddingTop="4.5dp" android:paddingRight="91.0dp" android:paddingBottom="4.5dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_centerVertical="true">
+                        <TextView android:textSize="18.2dp" android:textColor="@color/color_poem_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="设置应用开机自启动" />
+                        <TextView android:textSize="15.9dp" android:textColor="@color/color_poem_content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="9.1dp" android:text="@string/primary_enter_tip_2" />
+                    </LinearLayout>
+                </RelativeLayout>
+                <ImageView android:background="@color/color_tablayout_divide" android:layout_width="fill_parent" android:layout_height="0.5dp" />
+                <RelativeLayout android:id="@id/rl_setting_sys_3" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="4.5dp">
+                    <TextView android:textSize="13.6dp" android:gravity="center|right" android:id="@id/btn_go_3" android:paddingRight="9.1dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="去设置" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+                    <LinearLayout android:orientation="vertical" android:id="@id/ll_setting_3" android:paddingTop="4.5dp" android:paddingRight="91.0dp" android:paddingBottom="4.5dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_centerVertical="true">
+                        <TextView android:textSize="18.2dp" android:textColor="@color/color_poem_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="加入省电计划白名单" />
+                        <TextView android:textSize="15.9dp" android:textColor="@color/color_poem_content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="9.1dp" android:text="在系统电池优化列表中将本应用设为不允许优化" />
+                    </LinearLayout>
+                </RelativeLayout>
+                <ImageView android:background="@color/color_tablayout_divide" android:layout_width="fill_parent" android:layout_height="0.5dp" />
+                <RelativeLayout android:id="@+id/rl_setting_sys_4" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="4.5dp">
+                    <TextView android:textSize="13.6dp" android:gravity="center|right" android:id="@+id/btn_go_4" android:paddingRight="9.1dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="去开启" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+                    <LinearLayout android:orientation="vertical" android:id="@+id/ll_setting_4" android:paddingTop="4.5dp" android:paddingRight="91.0dp" android:paddingBottom="4.5dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_centerVertical="true">
+                        <TextView android:textSize="18.2dp" android:textColor="@color/color_poem_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="允许通知（后台灭屏拉起锁屏）" />
+                        <TextView android:textSize="15.9dp" android:textColor="@color/color_poem_content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="9.1dp" android:text="系统限制后台启动时，靠全屏通知显示锁屏；未开启则后台灭屏可能不显示" />
+                    </LinearLayout>
+                </RelativeLayout>
+                <ImageView android:background="@color/color_tablayout_divide" android:layout_width="fill_parent" android:layout_height="0.5dp" />
+                <RelativeLayout android:id="@+id/rl_setting_sys_5" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="4.5dp">
+                    <TextView android:textSize="13.6dp" android:gravity="center|right" android:id="@+id/btn_go_5" android:paddingRight="9.1dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="去开启" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+                    <LinearLayout android:orientation="vertical" android:id="@+id/ll_setting_5" android:paddingTop="4.5dp" android:paddingRight="91.0dp" android:paddingBottom="4.5dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_centerVertical="true">
+                        <TextView android:textSize="18.2dp" android:textColor="@color/color_poem_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="显示在其他应用上层（悬浮窗）" />
+                        <TextView android:textSize="15.9dp" android:textColor="@color/color_poem_content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="9.1dp" android:text="开启后后台灭屏可直接弹出自绘锁屏；部分机型还需单独开启「后台弹出界面」" />
+                    </LinearLayout>
+                </RelativeLayout>
+                <ImageView android:background="@color/color_tablayout_divide" android:layout_width="fill_parent" android:layout_height="0.5dp" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:id="@id/ll_setting_lock_theme" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="18.2dp">
+                <TextView android:textSize="20.5dp" android:textColor="@color/color_poem_content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="锁屏样式设置" />
+                <Space android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_weight="1.0" />
+                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" app:srcCompat="@drawable/ic_navigate_next_black_24dp" />
+            </LinearLayout>
+            <ImageView android:background="@color/color_tablayout_divide" android:layout_width="fill_parent" android:layout_height="0.5dp" android:layout_marginLeft="18.2dp" />
+            <LinearLayout android:orientation="vertical" android:id="@id/ll_setting_theme" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="36.4dp">
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="59.1dp" android:layout_marginTop="4.5dp">
+                    <TextView android:textSize="22.7dp" android:textColor="@color/color_poem_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="45.5dp" android:text="滑动解锁方向     " />
+                    <LinearLayout android:layout_width="fill_parent" android:layout_height="63.7dp" android:layout_marginLeft="6.8dp" android:layout_marginRight="6.8dp" android:animateLayoutChanges="true">
+                        <TextView android:textSize="22.7dp" android:textColor="@color/color_poem_title" android:gravity="center" android:id="@id/tv_unlock_b2t" android:background="@drawable/selector_filter_item_bg" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_margin="9.1dp" android:text="上滑" android:layout_weight="1.0" />
+                        <TextView android:textSize="22.7dp" android:textColor="@color/color_poem_title" android:gravity="center" android:id="@id/tv_unlock_l2r" android:background="@drawable/selector_filter_item_bg" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_margin="9.1dp" android:text="右滑" android:layout_weight="1.0" />
+                    </LinearLayout>
+                </LinearLayout>
+                <ImageView android:background="@color/color_tablayout_divide" android:layout_width="fill_parent" android:layout_height="0.5dp" />
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="59.1dp" android:layout_marginTop="4.5dp">
+                    <TextView android:textSize="22.7dp" android:textColor="@color/color_poem_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="45.5dp" android:text="文字方向              " />
+                    <LinearLayout android:layout_width="fill_parent" android:layout_height="63.7dp" android:layout_marginLeft="6.8dp" android:layout_marginRight="6.8dp" android:animateLayoutChanges="true">
+                        <TextView android:textSize="22.7dp" android:textColor="@color/color_poem_title" android:gravity="center" android:id="@id/tv_text_vertical" android:background="@drawable/selector_filter_item_bg" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_margin="9.1dp" android:text="竖排" android:layout_weight="1.0" />
+                        <TextView android:textSize="22.7dp" android:textColor="@color/color_poem_title" android:gravity="center" android:id="@id/tv_text_horizontal" android:background="@drawable/selector_filter_item_bg" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_margin="9.1dp" android:text="横排" android:layout_weight="1.0" />
+                    </LinearLayout>
+                </LinearLayout>
+                <ImageView android:background="@color/color_tablayout_divide" android:layout_width="fill_parent" android:layout_height="0.5dp" />
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@+id/ll_size_date" android:layout_width="fill_parent" android:layout_height="59.1dp" android:layout_marginTop="4.5dp">
+                    <TextView android:textSize="20.5dp" android:textColor="@color/color_poem_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="18.2dp" android:text="日期字号" />
+                    <SeekBar android:id="@+id/sb_size_date" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:max="70" />
+                    <TextView android:textSize="20.5dp" android:textColor="@color/color_poem_title" android:gravity="center" android:id="@+id/tv_size_date_value" android:layout_width="40.9dp" android:layout_height="wrap_content" android:text="34" />
+                </LinearLayout>
+                <ImageView android:background="@color/color_tablayout_divide" android:layout_width="fill_parent" android:layout_height="0.5dp" />
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@+id/ll_size_time" android:layout_width="fill_parent" android:layout_height="59.1dp" android:layout_marginTop="4.5dp">
+                    <TextView android:textSize="20.5dp" android:textColor="@color/color_poem_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="18.2dp" android:text="时间字号" />
+                    <SeekBar android:id="@+id/sb_size_time" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:max="70" />
+                    <TextView android:textSize="20.5dp" android:textColor="@color/color_poem_title" android:gravity="center" android:id="@+id/tv_size_time_value" android:layout_width="40.9dp" android:layout_height="wrap_content" android:text="84" />
+                </LinearLayout>
+                <ImageView android:background="@color/color_tablayout_divide" android:layout_width="fill_parent" android:layout_height="0.5dp" />
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@+id/ll_size_poem" android:layout_width="fill_parent" android:layout_height="59.1dp" android:layout_marginTop="4.5dp">
+                    <TextView android:textSize="20.5dp" android:textColor="@color/color_poem_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="18.2dp" android:text="诗句字号" />
+                    <SeekBar android:id="@+id/sb_size_poem" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:max="70" />
+                    <TextView android:textSize="20.5dp" android:textColor="@color/color_poem_title" android:gravity="center" android:id="@+id/tv_size_poem_value" android:layout_width="40.9dp" android:layout_height="wrap_content" android:text="20" />
+                </LinearLayout>
+                <ImageView android:background="@color/color_tablayout_divide" android:layout_width="fill_parent" android:layout_height="0.5dp" />
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_text_color" android:layout_width="fill_parent" android:layout_height="59.1dp" android:layout_marginTop="4.5dp">
+                    <TextView android:textSize="22.7dp" android:textColor="@color/color_poem_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="45.5dp" android:text="字体颜色        " />
+                    <Space android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_weight="1.0" />
+                    <LinearLayout android:gravity="center" android:background="@drawable/shape_rect" android:layout_width="36.4dp" android:layout_height="36.4dp" android:layout_marginRight="36.4dp">
+                        <TextView android:id="@id/tv_text_color" android:layout_width="34.6dp" android:layout_height="34.6dp" />
+                    </LinearLayout>
+                </LinearLayout>
+                <ImageView android:background="@color/color_tablayout_divide" android:layout_width="fill_parent" android:layout_height="0.5dp" />
+                <RelativeLayout android:layout_width="fill_parent" android:layout_height="59.1dp">
+                    <TextView android:textSize="22.7dp" android:textColor="@color/color_poem_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="锁屏显示时间" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+                    <androidx.appcompat.widget.SwitchCompat android:id="@id/sc_switch_show_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="27.3dp" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+                </RelativeLayout>
+                <ImageView android:background="@color/color_tablayout_divide" android:layout_width="fill_parent" android:layout_height="0.5dp" />
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_time_format" android:layout_width="fill_parent" android:layout_height="59.1dp" android:layout_marginTop="4.5dp">
+                    <TextView android:textSize="22.7dp" android:textColor="@color/color_poem_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="45.5dp" android:text="时间显示格式              " />
+                    <LinearLayout android:layout_width="fill_parent" android:layout_height="63.7dp" android:layout_marginLeft="6.8dp" android:layout_marginRight="6.8dp" android:animateLayoutChanges="true">
+                        <TextView android:textSize="22.7dp" android:textColor="@color/color_poem_title" android:gravity="center" android:id="@id/tv_time_format_digital" android:background="@drawable/selector_filter_item_bg" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_margin="9.1dp" android:text="数字" android:layout_weight="1.0" />
+                        <TextView android:textSize="22.7dp" android:textColor="@color/color_poem_title" android:gravity="center" android:id="@id/tv_time_format_hanzi" android:background="@drawable/selector_filter_item_bg" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_margin="9.1dp" android:text="文字" android:layout_weight="1.0" />
+                    </LinearLayout>
+                </LinearLayout>
+                <ImageView android:background="@color/color_tablayout_divide" android:layout_width="fill_parent" android:layout_height="0.5dp" />
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@+id/ll_clock_year" android:layout_width="fill_parent" android:layout_height="59.1dp" android:layout_marginTop="4.5dp">
+                    <TextView android:textSize="20.5dp" android:textColor="@color/color_poem_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="18.2dp" android:text="年份" />
+                    <LinearLayout android:layout_width="fill_parent" android:layout_height="63.7dp" android:layout_marginLeft="6.8dp" android:layout_marginRight="6.8dp">
+                        <TextView android:textSize="20.5dp" android:textColor="@color/color_poem_title" android:gravity="center" android:id="@+id/tv_clock_year_ganzhi" android:background="@drawable/selector_filter_item_bg" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_margin="9.1dp" android:text="干支年" android:layout_weight="1.0" />
+                        <TextView android:textSize="20.5dp" android:textColor="@color/color_poem_title" android:gravity="center" android:id="@+id/tv_clock_year_ad" android:background="@drawable/selector_filter_item_bg" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_margin="9.1dp" android:text="公元年" android:layout_weight="1.0" />
+                    </LinearLayout>
+                </LinearLayout>
+                <ImageView android:background="@color/color_tablayout_divide" android:layout_width="fill_parent" android:layout_height="0.5dp" />
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@+id/ll_clock_day" android:layout_width="fill_parent" android:layout_height="59.1dp" android:layout_marginTop="4.5dp">
+                    <TextView android:textSize="20.5dp" android:textColor="@color/color_poem_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="18.2dp" android:text="日期" />
+                    <LinearLayout android:layout_width="fill_parent" android:layout_height="63.7dp" android:layout_marginLeft="6.8dp" android:layout_marginRight="6.8dp">
+                        <TextView android:textSize="19.1dp" android:textColor="@color/color_poem_title" android:gravity="center" android:id="@+id/tv_clock_day_ganzhi" android:background="@drawable/selector_filter_item_bg" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_margin="6.8dp" android:text="干支日" android:layout_weight="1.0" />
+                        <TextView android:textSize="19.1dp" android:textColor="@color/color_poem_title" android:gravity="center" android:id="@+id/tv_clock_day_lunar" android:background="@drawable/selector_filter_item_bg" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_margin="6.8dp" android:text="农历日" android:layout_weight="1.0" />
+                        <TextView android:textSize="19.1dp" android:textColor="@color/color_poem_title" android:gravity="center" android:id="@+id/tv_clock_day_gregorian" android:background="@drawable/selector_filter_item_bg" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_margin="6.8dp" android:text="公历日" android:layout_weight="1.0" />
+                    </LinearLayout>
+                </LinearLayout>
+                <ImageView android:background="@color/color_tablayout_divide" android:layout_width="fill_parent" android:layout_height="0.5dp" />
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@+id/ll_clock_hour" android:layout_width="fill_parent" android:layout_height="59.1dp" android:layout_marginTop="4.5dp">
+                    <TextView android:textSize="20.5dp" android:textColor="@color/color_poem_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="18.2dp" android:text="时刻" />
+                    <LinearLayout android:layout_width="fill_parent" android:layout_height="63.7dp" android:layout_marginLeft="6.8dp" android:layout_marginRight="6.8dp">
+                        <TextView android:textSize="20.5dp" android:textColor="@color/color_poem_title" android:gravity="center" android:id="@+id/tv_clock_hour_number" android:background="@drawable/selector_filter_item_bg" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_margin="9.1dp" android:text="数字时" android:layout_weight="1.0" />
+                        <TextView android:textSize="20.5dp" android:textColor="@color/color_poem_title" android:gravity="center" android:id="@+id/tv_clock_hour_shichen" android:background="@drawable/selector_filter_item_bg" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_margin="9.1dp" android:text="生肖时" android:layout_weight="1.0" />
+                    </LinearLayout>
+                </LinearLayout>
+                <ImageView android:background="@color/color_tablayout_divide" android:layout_width="fill_parent" android:layout_height="0.5dp" />
+            </LinearLayout>
+            <Space android:layout_width="fill_parent" android:layout_height="136.5dp" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

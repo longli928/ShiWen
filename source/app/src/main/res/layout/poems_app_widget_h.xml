@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:id="@id/ll_root_appwidget" android:padding="@dimen/widget_margin" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="22.7dp" android:textColor="@android:color/white" android:gravity="left" android:id="@id/appwidget_text0" android:background="@android:color/transparent" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="4.5dp" android:text="晴川历历汉阳树&#10;芳草萋萋鹦鹉洲" />
+    <TextView android:textSize="18.2dp" android:textColor="@android:color/white" android:gravity="right" android:id="@id/appwidget_text_sign" android:background="@android:color/transparent" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="——崔颢 《黄鹤楼》" />
+</LinearLayout>

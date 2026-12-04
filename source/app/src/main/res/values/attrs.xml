@@ -1,0 +1,142 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <attr name="alphaSlider" format="boolean" />
+  <attr name="alphaSliderView" format="reference" />
+  <attr name="animAlphaStart" format="float" />
+  <attr name="animDuration" format="integer" />
+  
+  
+  
+  <attr name="charSpacingExtra" format="dimension" />
+  
+  <attr name="civ_border_color" format="color" />
+  <attr name="civ_border_overlay" format="boolean" />
+  <attr name="civ_border_width" format="dimension" />
+  <attr name="civ_fill_color" format="color" />
+  <attr name="collapseText" format="string" />
+  
+  
+  
+  
+  
+  
+  <attr name="cropBorderColor" format="color" />
+  <attr name="cropBorderWidth" format="dimension" />
+  <attr name="cropFocusHeight" format="dimension" />
+  <attr name="cropFocusWidth" format="dimension" />
+  <attr name="cropMaskColor" format="color" />
+  <attr name="cropStyle">
+    <enum name="circle" value="1" />
+    <enum name="rectangle" value="0" />
+  </attr>
+  <attr name="density" format="integer" />
+  <attr name="expandText" format="string" />
+  
+  
+  
+  <attr name="fab_addButtonColorNormal" format="color" />
+  <attr name="fab_addButtonColorPressed" format="color" />
+  <attr name="fab_addButtonPlusIconColor" format="color" />
+  <attr name="fab_addButtonSize">
+    <enum name="mini" value="1" />
+    <enum name="normal" value="0" />
+  </attr>
+  <attr name="fab_addButtonStrokeVisible" format="boolean" />
+  <attr name="fab_colorDisabled" format="color" />
+  <attr name="fab_colorNormal" format="color" />
+  <attr name="fab_colorPressed" format="color" />
+  <attr name="fab_expandDirection">
+    <enum name="down" value="1" />
+    <enum name="left" value="2" />
+    <enum name="right" value="3" />
+    <enum name="up" value="0" />
+  </attr>
+  <attr name="fab_icon" format="reference" />
+  <attr name="fab_labelStyle" format="reference" />
+  <attr name="fab_labelsPosition">
+    <enum name="left" value="0" />
+    <enum name="right" value="1" />
+  </attr>
+  <attr name="fab_plusIconColor" format="color" />
+  <attr name="fab_size">
+    <enum name="mini" value="1" />
+    <enum name="normal" value="0" />
+  </attr>
+  <attr name="fab_stroke_visible" format="boolean" />
+  <attr name="fab_title" format="string" />
+  <attr name="forbiddenActionMenu" format="boolean" />
+  
+  
+  
+  <attr name="inVerticalOrientation" format="boolean" />
+  <attr name="initialColor" format="integer" />
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  <attr name="lightnessSlider" format="boolean" />
+  <attr name="lightnessSliderView" format="reference" />
+  <attr name="lineSpacingExtra" format="dimension" />
+  <attr name="maxCollapsedLines" format="integer" />
+  
+  <attr name="pickerButtonCancel" format="reference|string" />
+  <attr name="pickerButtonOk" format="reference|string" />
+  <attr name="pickerColorEditTextColor" format="integer" />
+  <attr name="pickerTitle" format="reference|string" />
+  <attr name="progress_loaded_color" format="reference|color" />
+  <attr name="progress_radius" format="reference|dimension" />
+  <attr name="progress_show_text" format="boolean" />
+  <attr name="progress_text_color" format="reference|color" />
+  <attr name="progress_text_size" format="reference|dimension" />
+  <attr name="progress_unload_color" format="reference|color" />
+  <attr name="progress_width" format="reference|dimension" />
+  
+  <attr name="showActionMenu" format="boolean" />
+  
+  
+  
+  
+  
+  
+  
+  
+  <attr name="textHeightColor" format="color" />
+  <attr name="textHeightLightColor" format="color" />
+  <attr name="textJustify" format="boolean" />
+  <attr name="textLeftToRight" format="boolean" />
+  <attr name="underLineColor" format="color" />
+  <attr name="underLineText" format="boolean" />
+  <attr name="underLineWidth" format="float" />
+  <attr name="underlineOffset" format="dimension" />
+  <attr name="wheelType">
+    <enum name="CIRCLE" value="1" />
+    <enum name="FLOWER" value="0" />
+  </attr>
+  <declare-styleable name="GwFloatingActionButton">
+    <attr name="fab_colorNormal" />
+    <attr name="fab_colorPressed" />
+    <attr name="fab_colorDisabled" />
+    <attr name="fab_size" />
+    <attr name="fab_icon" />
+    <attr name="fab_title" />
+    <attr name="fab_stroke_visible" />
+  </declare-styleable>
+  <declare-styleable name="GwAddFloatingActionButton">
+    <attr name="fab_plusIconColor" />
+  </declare-styleable>
+  <declare-styleable name="GwFloatingActionsMenu">
+    <attr name="fab_addButtonPlusIconColor" />
+    <attr name="fab_addButtonColorNormal" />
+    <attr name="fab_addButtonColorPressed" />
+    <attr name="fab_addButtonSize" />
+    <attr name="fab_addButtonStrokeVisible" />
+    <attr name="fab_expandDirection" />
+    <attr name="fab_labelStyle" />
+    <attr name="fab_labelsPosition" />
+  </declare-styleable></resources>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- v315：阅读页与引导页底栏圆钮——透明液态玻璃（日间近透明、夜间灰色）。
+     尺寸与椭圆形状由布局决定；选中/未选中都用中性玻璃描边，去掉原来的金色圈，
+     选中态仍由文字颜色（colorAccent）区分。 -->
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_selected="true">
+        <layer-list>
+            <item>
+                <shape android:shape="oval">
+                    <gradient android:type="linear" android:angle="315"
+                        android:startColor="@color/glass_neutral_top"
+                        android:centerColor="@color/glass_neutral_body"
+                        android:endColor="@color/glass_neutral_base" />
+                </shape>
+            </item>
+            <item>
+                <shape android:shape="oval">
+                    <gradient android:type="radial" android:centerX="0.34" android:centerY="0.08"
+                        android:gradientRadius="22dp"
+                        android:startColor="@color/glass_neutral_glint"
+                        android:centerColor="@android:color/transparent"
+                        android:endColor="@android:color/transparent" />
+                </shape>
+            </item>
+            <item>
+                <shape android:shape="oval">
+                    <stroke android:width="0.9dp" android:color="@color/glass_neutral_rim" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+    <item>
+        <layer-list>
+            <item>
+                <shape android:shape="oval">
+                    <gradient android:type="linear" android:angle="315"
+                        android:startColor="@color/glass_neutral_top"
+                        android:centerColor="@color/glass_neutral_body"
+                        android:endColor="@color/glass_neutral_base" />
+                </shape>
+            </item>
+            <item>
+                <shape android:shape="oval">
+                    <gradient android:type="radial" android:centerX="0.34" android:centerY="0.08"
+                        android:gradientRadius="22dp"
+                        android:startColor="@color/glass_neutral_glint"
+                        android:centerColor="@android:color/transparent"
+                        android:endColor="@android:color/transparent" />
+                </shape>
+            </item>
+            <item>
+                <shape android:shape="oval">
+                    <stroke android:width="0.9dp" android:color="@color/glass_neutral_rim" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+</selector>

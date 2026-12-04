@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="9.1dp" android:layout_marginTop="9.1dp" android:layout_marginRight="9.1dp" android:layout_marginBottom="4.5dp" app:cardElevation="2.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:background="@drawable/selector_item_bg" android:paddingLeft="18.2dp" android:paddingTop="22.7dp" android:paddingRight="18.2dp" android:paddingBottom="22.7dp" android:addStatesFromChildren="true" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:id="@id/rl_book_view" android:paddingLeft="13.6dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true">
+            <TextView android:textSize="21.8dp" android:textColor="@color/color_poem_title" android:id="@id/tv_book_view_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="忆秦娥" android:layout_alignParentTop="true" android:transitionName="@string/transition_string_poem_name" />
+            <TextView android:textSize="16.4dp" android:textColor="@color/colorAccent" android:id="@id/tv_book_view_author" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="13.6dp" android:text="毛泽东" android:layout_below="@id/tv_book_view_title" />
+            <TextView android:textSize="19.1dp" android:textColor="@color/color_poem_content" android:id="@id/tv_book_view_content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="22.7dp" android:layout_marginRight="18.2dp" android:maxLines="1" android:layout_below="@id/tv_book_view_author" />
+        </RelativeLayout>
+    </RelativeLayout>
+</androidx.cardview.widget.CardView>

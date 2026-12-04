@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.AppBarLayout android:theme="@style/AppTheme.AppBarOverlay" android:id="@id/app_bar" android:layout_width="fill_parent" android:layout_height="wrap_content" app:elevation="2.0dip">
+        <ImageView android:id="@id/iv_status_bar" android:background="@android:color/transparent" android:layout_width="wrap_content" android:layout_height="1.0dip" />
+        <androidx.appcompat.widget.Toolbar android:id="@id/toolbar" android:background="?colorPrimary" android:layout_width="fill_parent" android:layout_height="59.1dp" android:minHeight="59.1dp" app:popupTheme="@style/AppTheme.PopupOverlay" />
+    </com.google.android.material.appbar.AppBarLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingLeft="22.7dp" android:paddingRight="22.7dp" android:layout_width="fill_parent" android:layout_height="59.1dp" android:layout_marginTop="4.5dp">
+        <TextView android:textSize="22.7dp" android:textColor="@color/color_poem_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="45.5dp" android:text="字体大小        " />
+        <LinearLayout android:layout_width="fill_parent" android:layout_height="63.7dp" android:layout_marginLeft="6.8dp" android:layout_marginRight="6.8dp">
+            <TextView android:textSize="20.5dp" android:textColor="@color/color_poem_title" android:gravity="center" android:id="@id/tv_text_size_small" android:background="@drawable/selector_filter_item_bg" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_margin="9.1dp" android:text="小" android:layout_weight="1.0" />
+            <TextView android:textSize="22.7dp" android:textColor="@color/color_poem_title" android:gravity="center" android:id="@id/tv_text_size_normal" android:background="@drawable/selector_filter_item_bg" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_margin="9.1dp" android:text="中" android:layout_weight="1.0" />
+            <TextView android:textSize="25.0dp" android:textColor="@color/color_poem_title" android:gravity="center" android:id="@id/tv_text_size_big" android:background="@drawable/selector_filter_item_bg" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_margin="9.1dp" android:text="大" android:layout_weight="1.0" />
+        </LinearLayout>
+    </LinearLayout>
+    <ImageView android:background="@color/color_tablayout_divide" android:layout_width="fill_parent" android:layout_height="0.5dp" android:layout_marginLeft="18.2dp" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingLeft="22.7dp" android:paddingRight="22.7dp" android:layout_width="fill_parent" android:layout_height="59.1dp" android:layout_marginTop="4.5dp">
+        <TextView android:textSize="22.7dp" android:textColor="@color/color_poem_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="45.5dp" android:text="切换章节     " />
+        <LinearLayout android:layout_width="fill_parent" android:layout_height="63.7dp" android:layout_marginLeft="6.8dp" android:layout_marginRight="6.8dp">
+            <TextView android:textSize="22.7dp" android:textColor="@color/color_poem_title" android:gravity="center" android:id="@id/tv_tap_mode_edge" android:background="@drawable/selector_filter_item_bg" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_marginLeft="27.3dp" android:layout_marginTop="9.1dp" android:layout_marginRight="27.3dp" android:layout_marginBottom="9.1dp" android:text="两侧" android:layout_weight="1.0" />
+            <TextView android:textSize="22.7dp" android:textColor="@color/color_poem_title" android:gravity="center" android:id="@id/tv_tap_mode_scroll" android:background="@drawable/selector_filter_item_bg" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_marginLeft="27.3dp" android:layout_marginTop="9.1dp" android:layout_marginRight="27.3dp" android:layout_marginBottom="9.1dp" android:text="滚动" android:layout_weight="1.0" />
+        </LinearLayout>
+    </LinearLayout>
+    <ImageView android:background="@color/color_tablayout_divide" android:layout_width="fill_parent" android:layout_height="0.5dp" android:layout_marginLeft="18.2dp" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingLeft="22.7dp" android:paddingRight="22.7dp" android:layout_width="fill_parent" android:layout_height="59.1dp" android:layout_marginTop="4.5dp">
+        <TextView android:textSize="22.7dp" android:textColor="@color/color_poem_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="45.5dp" android:text="文字方向     " />
+        <LinearLayout android:layout_width="fill_parent" android:layout_height="63.7dp" android:layout_marginLeft="6.8dp" android:layout_marginRight="6.8dp" android:animateLayoutChanges="true">
+            <TextView android:textSize="22.7dp" android:textColor="@color/color_poem_title" android:gravity="center" android:id="@id/tv_text_vertical" android:background="@drawable/selector_filter_item_bg" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_marginLeft="27.3dp" android:layout_marginTop="9.1dp" android:layout_marginRight="27.3dp" android:layout_marginBottom="9.1dp" android:text="竖排" android:layout_weight="1.0" />
+            <TextView android:textSize="22.7dp" android:textColor="@color/color_poem_title" android:gravity="center" android:id="@id/tv_text_horizontal" android:background="@drawable/selector_filter_item_bg" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_marginLeft="27.3dp" android:layout_marginTop="9.1dp" android:layout_marginRight="27.3dp" android:layout_marginBottom="9.1dp" android:text="横排" android:layout_weight="1.0" />
+        </LinearLayout>
+    </LinearLayout>
+    <ImageView android:background="@color/color_tablayout_divide" android:layout_width="fill_parent" android:layout_height="0.5dp" android:layout_marginLeft="18.2dp" />
+    <LinearLayout android:orientation="vertical" android:id="@id/ll_vertical_setting" android:layout_width="fill_parent" android:layout_height="wrap_content" android:animateLayoutChanges="true">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingLeft="22.7dp" android:paddingRight="22.7dp" android:layout_width="fill_parent" android:layout_height="59.1dp" android:layout_marginTop="4.5dp">
+            <TextView android:textSize="22.7dp" android:textColor="@color/color_poem_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="45.5dp" android:text="竖排阅读方向  " />
+            <LinearLayout android:layout_width="fill_parent" android:layout_height="63.7dp" android:layout_marginLeft="6.8dp" android:layout_marginRight="6.8dp">
+                <TextView android:textSize="22.7dp" android:textColor="@color/color_poem_title" android:gravity="center" android:id="@id/tv_text_rtl" android:background="@drawable/selector_filter_item_bg" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_marginLeft="13.6dp" android:layout_marginTop="9.1dp" android:layout_marginRight="13.6dp" android:layout_marginBottom="9.1dp" android:text="右向左" android:layout_weight="1.0" />
+                <TextView android:textSize="22.7dp" android:textColor="@color/color_poem_title" android:gravity="center" android:id="@id/tv_text_ltr" android:background="@drawable/selector_filter_item_bg" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_marginLeft="13.6dp" android:layout_marginTop="9.1dp" android:layout_marginRight="13.6dp" android:layout_marginBottom="9.1dp" android:text="左向右" android:layout_weight="1.0" />
+            </LinearLayout>
+        </LinearLayout>
+        <ImageView android:background="@color/color_tablayout_divide" android:layout_width="fill_parent" android:layout_height="0.5dp" android:layout_marginLeft="18.2dp" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingLeft="22.7dp" android:paddingRight="22.7dp" android:layout_width="fill_parent" android:layout_height="59.1dp" android:layout_marginTop="4.5dp">
+            <TextView android:textSize="22.7dp" android:textColor="@color/color_poem_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="45.5dp" android:text="竖排行间距    " />
+            <LinearLayout android:layout_width="fill_parent" android:layout_height="63.7dp" android:layout_marginLeft="6.8dp" android:layout_marginRight="6.8dp">
+                <TextView android:textSize="22.7dp" android:textColor="@color/color_poem_title" android:gravity="center" android:id="@id/tv_text_line_spacing_small" android:background="@drawable/selector_filter_item_bg" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_margin="9.1dp" android:text="小" android:layout_weight="1.0" />
+                <TextView android:textSize="22.7dp" android:textColor="@color/color_poem_title" android:gravity="center" android:id="@id/tv_text_line_spacing_normal" android:background="@drawable/selector_filter_item_bg" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_margin="9.1dp" android:text="中" android:layout_weight="1.0" />
+                <TextView android:textSize="22.7dp" android:textColor="@color/color_poem_title" android:gravity="center" android:id="@id/tv_text_line_spacing_big" android:background="@drawable/selector_filter_item_bg" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_margin="9.1dp" android:text="大" android:layout_weight="1.0" />
+            </LinearLayout>
+        </LinearLayout>
+        <ImageView android:background="@color/color_tablayout_divide" android:layout_width="fill_parent" android:layout_height="0.5dp" android:layout_marginLeft="18.2dp" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingLeft="22.7dp" android:paddingRight="22.7dp" android:layout_width="fill_parent" android:layout_height="59.1dp" android:layout_marginTop="4.5dp">
+            <TextView android:textSize="22.7dp" android:textColor="@color/color_poem_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="45.5dp" android:text="竖排字符间距 " />
+            <LinearLayout android:layout_width="fill_parent" android:layout_height="63.7dp" android:layout_marginLeft="6.8dp" android:layout_marginRight="6.8dp">
+                <TextView android:textSize="22.7dp" android:textColor="@color/color_poem_title" android:gravity="center" android:id="@id/tv_text_char_spacing_small" android:background="@drawable/selector_filter_item_bg" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_margin="9.1dp" android:text="小" android:layout_weight="1.0" />
+                <TextView android:textSize="22.7dp" android:textColor="@color/color_poem_title" android:gravity="center" android:id="@id/tv_text_char_spacing_normal" android:background="@drawable/selector_filter_item_bg" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_margin="9.1dp" android:text="中" android:layout_weight="1.0" />
+                <TextView android:textSize="22.7dp" android:textColor="@color/color_poem_title" android:gravity="center" android:id="@id/tv_text_char_spacing_big" android:background="@drawable/selector_filter_item_bg" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_margin="9.1dp" android:text="大" android:layout_weight="1.0" />
+            </LinearLayout>
+        </LinearLayout>
+        <ImageView android:background="@color/color_tablayout_divide" android:layout_width="fill_parent" android:layout_height="0.5dp" android:layout_marginLeft="18.2dp" />
+        <RelativeLayout android:paddingLeft="22.7dp" android:paddingRight="22.7dp" android:layout_width="fill_parent" android:layout_height="59.1dp">
+            <TextView android:textSize="22.7dp" android:textColor="@color/color_poem_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="竖排文字下划线" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+            <androidx.appcompat.widget.SwitchCompat android:id="@id/sc_switch_under_line" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="18.2dp" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        </RelativeLayout>
+        <ImageView android:background="@color/color_tablayout_divide" android:layout_width="fill_parent" android:layout_height="0.5dp" android:layout_marginLeft="18.2dp" />
+    </LinearLayout>
+</LinearLayout>

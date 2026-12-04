@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:id="@id/rl_root_layout" android:fitsSystemWindows="false" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.AppBarLayout android:theme="@style/AppTheme.AppBarOverlay" android:id="@id/app_bar" android:layout_width="fill_parent" android:layout_height="wrap_content" app:elevation="2.0dip">
+        <ImageView android:id="@id/iv_status_bar" android:background="@android:color/transparent" android:layout_width="wrap_content" android:layout_height="1.0dip" />
+        <androidx.appcompat.widget.Toolbar android:id="@id/toolbar" android:background="?colorPrimary" android:layout_width="fill_parent" android:layout_height="59.1dp" android:minHeight="59.1dp" app:popupTheme="@style/AppTheme.PopupOverlay" />
+    </com.google.android.material.appbar.AppBarLayout>
+    <TextView android:textSize="22.7dp" android:textColor="@color/color_poem_title" android:gravity="center" android:id="@id/tv_empty" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="空空如也" />
+    <app.zengpu.com.utilskit.widget.pull_to_refresh_load.RefreshAndLoadRecyclerView android:id="@id/rlrv_list" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/app_bar">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_list" android:paddingBottom="4.5dp" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </app.zengpu.com.utilskit.widget.pull_to_refresh_load.RefreshAndLoadRecyclerView>
+    <LinearLayout android:orientation="vertical" android:id="@id/ll_empty" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/app_bar">
+        <TextView android:textSize="21.8dp" android:textColor="@color/color_poem_title" android:gravity="center_vertical" android:id="@id/tv_filter_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="31.8dp" android:layout_marginTop="45.5dp" android:layout_marginRight="4.5dp" android:text="热门搜索" />
+        <app.zengpu.com.utilskit.NoScrollGridView android:id="@id/gv_search_items" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="9.1dp" android:layout_marginTop="18.2dp" android:layout_marginRight="9.1dp" android:layout_marginBottom="18.2dp" android:horizontalSpacing="18.2dp" android:verticalSpacing="18.2dp" android:numColumns="3" android:choiceMode="singleChoice" />
+    </LinearLayout>
+    <LinearLayout android:gravity="right" android:orientation="vertical" android:id="@id/ll_search" android:background="@color/colorPrimaryDark" android:visibility="visible" android:fitsSystemWindows="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="3.0">
+            <EditText android:textSize="21.8dp" android:textColor="@color/color_poem_title" android:textColorHint="@color/color_poem_content" android:gravity="center_vertical" android:id="@id/et_search_content" android:background="@drawable/shape_search_edittext" android:paddingLeft="13.6dp" android:paddingRight="13.6dp" android:focusable="true" android:layout_width="341.2dp" android:layout_height="54.6dp" android:hint="请输入关键词" android:singleLine="true" />
+            <RadioGroup android:gravity="center" android:orientation="horizontal" android:id="@id/rg_search_type_menu" android:paddingRight="11.4dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="68.2dp">
+                <RadioButton android:textSize="17.3dp" android:textColor="@color/color_poem_content" android:id="@id/rb_search_menu_pinyin" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="22.7dp" android:checked="true" android:text="按内容" android:shadowColor="@color/color_poem_content" />
+                <RadioButton android:textSize="17.3dp" android:textColor="@color/color_poem_content" android:id="@id/rb_search_menu_hanzi" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="22.7dp" android:text="按作者" android:shadowColor="@color/color_poem_content" />
+                <RadioButton android:textSize="17.3dp" android:textColor="@color/color_poem_content" android:layout_gravity="right" android:id="@id/rb_search_menu_book" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="按典籍" android:shadowColor="@color/color_poem_content" />
+            </RadioGroup>
+        </LinearLayout>
+        <androidx.appcompat.widget.AppCompatImageButton android:id="@id/fab" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_marginRight="@dimen/fab_margin" android:layout_marginBottom="@dimen/fab_margin" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" android:background="@drawable/home_fab_glass_pressable" android:src="@drawable/ic_check_white_24dp" android:tint="@color/ui_cyan_on_surface" android:scaleType="centerInside" android:padding="9.0dip" />
+    </LinearLayout>
+</RelativeLayout>

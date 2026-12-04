@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_font_family_body_1_material">sans-serif</string>
+    <string name="abc_font_family_body_2_material">sans-serif-medium</string>
+    <string name="abc_font_family_button_material">sans-serif-medium</string>
+    <string name="abc_font_family_caption_material">sans-serif</string>
+    <string name="abc_font_family_display_1_material">sans-serif</string>
+    <string name="abc_font_family_display_2_material">sans-serif</string>
+    <string name="abc_font_family_display_3_material">sans-serif</string>
+    <string name="abc_font_family_display_4_material">sans-serif-light</string>
+    <string name="abc_font_family_headline_material">sans-serif</string>
+    <string name="abc_font_family_menu_material">sans-serif</string>
+    <string name="abc_font_family_subhead_material">sans-serif</string>
+    <string name="abc_font_family_title_material">sans-serif-medium</string>
+    <string name="action_search">搜索</string>
+    <string name="action_settings">筛选</string>
+    
+    <string name="app_name">诗文</string>
+    <string name="appwidget_text">EXAMPLE</string>
+    <string name="lock_screen_tip_0">• 通过小部件定时刷新确保锁屏不被销毁</string>
+    
+    
+    <string name="primary_enter_tip_1">• 锁屏权限开启后，才能正常显示</string>
+    <string name="primary_enter_tip_2">• 确保开机后能保持正常锁屏行为</string>
+    
+    
+    
+    <string name="transition_string_author_header">transition_string_author_header</string>
+    <string name="transition_string_author_name">transition_string_author_name</string>
+    <string name="transition_string_poem_name">transition_string_poem_name</string>
+</resources>

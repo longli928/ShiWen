@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:gravity="center" android:layout_gravity="center" android:background="@android:color/transparent" android:paddingLeft="0.5dp" android:paddingTop="0.5dp" android:paddingRight="2.7dp" android:paddingBottom="3.2dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="127.4dp" android:minHeight="127.4dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ProgressBar android:id="@id/easy_progress_bar" android:layout_width="60.0dip" android:layout_height="60.0dip" android:indeterminate="true" android:indeterminateTint="@color/ui_cyan_control" android:layout_centerInParent="true" android:foregroundGravity="center" style="@style/Widget.AppCompat.ProgressBar" />
+        <TextView android:textSize="16.4dp" android:textColor="@android:color/white" android:gravity="center" android:id="@id/easy_progress_dialog_message" android:paddingTop="6.4dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/easy_progress_bar" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+</FrameLayout>

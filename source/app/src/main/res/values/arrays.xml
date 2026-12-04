@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="books_filter_type">
+        <item>不限</item>
+        <item>诗经</item>
+        <item>楚辞</item>
+        <item>论语</item>
+        <item>四书五经</item>
+    </string-array>
+    <string-array name="books_filter_type_1">
+        <item>诗经</item>
+    </string-array>
+    <string-array name="books_filter_type_2">
+        <item>楚辞</item>
+    </string-array>
+    <string-array name="books_filter_type_3">
+        <item>论语</item>
+    </string-array>
+    <string-array name="books_filter_type_4">
+        <item>四书五经</item>
+    </string-array>
+    <string-array name="poems_filter_c">
+        <item>不限</item>
+        <item>先秦</item>
+        <item>两汉</item>
+        <item>魏晋</item>
+        <item>南北朝</item>
+        <item>隋</item>
+        <item>唐</item>
+        <item>五代</item>
+        <item>宋</item>
+        <item>元</item>
+        <item>清</item>
+        <item>其他</item>
+    </string-array>
+    <string-array name="poems_filter_t">
+        <item>不限</item>
+    </string-array>
+    <string-array name="poems_filter_x">
+        <item>不限</item>
+        <item>五言绝句</item>
+        <item>七言绝句</item>
+        <item>五言律诗</item>
+        <item>七言律诗</item>
+        <item>五言古诗</item>
+        <item>七言古诗</item>
+        <item>乐府诗</item>
+        <item>唐诗</item>
+        <item>宋词</item>
+        <item>五代词</item>
+        <item>元曲</item>
+        <item>诗经</item>
+        <item>楚辞</item>
+        <item>论语</item>
+        <item>四书五经</item>
+        <item>蒙学</item>
+        <item>其他</item>
+    </string-array>
+    
+    <string-array name="sentences_filter_c">
+        <item>不限</item>
+        <item>抒情</item>
+        <item>四季</item>
+        <item>山水</item>
+        <item>天气</item>
+        <item>人物</item>
+        <item>人生</item>
+        <item>生活</item>
+        <item>节日</item>
+        <item>动物</item>
+        <item>植物</item>
+        <item>食物</item>
+    </string-array>
+    <string-array name="sentences_filter_t_1">
+        <item>不限</item>
+        <item>情</item>
+        <item>友</item>
+        <item>别</item>
+        <item>思</item>
+        <item>乡</item>
+        <item>愁</item>
+        <item>孤</item>
+        <item>忆</item>
+    </string-array>
+    <string-array name="sentences_filter_t_10">
+        <item>不限</item>
+        <item>荷</item>
+        <item>桃</item>
+        <item>梨</item>
+        <item>梅</item>
+        <item>菊</item>
+        <item>叶</item>
+        <item>柳</item>
+        <item>竹</item>
+    </string-array>
+    <string-array name="sentences_filter_t_11">
+        <item>不限</item>
+        <item>茶</item>
+        <item>酒</item>
+        <item>荔枝</item>
+    </string-array>
+    <string-array name="sentences_filter_t_2">
+        <item>不限</item>
+        <item>春</item>
+        <item>夏</item>
+        <item>秋</item>
+        <item>冬</item>
+    </string-array>
+    <string-array name="sentences_filter_t_3">
+        <item>不限</item>
+        <item>山</item>
+        <item>水</item>
+        <item>江</item>
+        <item>河</item>
+        <item>湖</item>
+        <item>海</item>
+    </string-array>
+    <string-array name="sentences_filter_t_4">
+        <item>不限</item>
+        <item>风</item>
+        <item>雨</item>
+        <item>云</item>
+        <item>雪</item>
+        <item>月</item>
+        <item>星</item>
+    </string-array>
+    <string-array name="sentences_filter_t_5">
+        <item>不限</item>
+        <item>父</item>
+        <item>母</item>
+        <item>女</item>
+        <item>师</item>
+        <item>童</item>
+    </string-array>
+    <string-array name="sentences_filter_t_6">
+        <item>不限</item>
+        <item>书</item>
+        <item>梦</item>
+        <item>青春</item>
+        <item>岁月</item>
+        <item>年</item>
+        <item>战</item>
+    </string-array>
+    <string-array name="sentences_filter_t_7">
+        <item>不限</item>
+        <item>田</item>
+        <item>塞</item>
+        <item>桥</item>
+        <item>村</item>
+        <item>家</item>
+    </string-array>
+    <string-array name="sentences_filter_t_8">
+        <item>不限</item>
+        <item>元日</item>
+        <item>元夕</item>
+        <item>寒食</item>
+        <item>清明</item>
+        <item>端午</item>
+        <item>七夕</item>
+        <item>中秋</item>
+        <item>重阳</item>
+    </string-array>
+    <string-array name="sentences_filter_t_9">
+        <item>不限</item>
+        <item>马</item>
+        <item>鸟</item>
+        <item>雁</item>
+        <item>鹤</item>
+        <item>鱼</item>
+    </string-array>
+</resources>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:fitsSystemWindows="false" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.AppBarLayout android:theme="@style/AppTheme.AppBarOverlay" android:id="@id/app_bar" android:layout_width="fill_parent" android:layout_height="wrap_content" app:elevation="2.0dip">
+        <ImageView android:id="@id/iv_status_bar" android:background="@android:color/transparent" android:layout_width="wrap_content" android:layout_height="1.0dip" />
+        <androidx.appcompat.widget.Toolbar android:id="@id/toolbar" android:background="?colorPrimary" android:layout_width="fill_parent" android:layout_height="59.1dp" android:minHeight="59.1dp" app:popupTheme="@style/AppTheme.PopupOverlay" />
+    </com.google.android.material.appbar.AppBarLayout>
+    <ScrollView android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/app_bar">
+        <LinearLayout android:orientation="vertical" android:paddingLeft="9.1dp" android:paddingRight="9.1dp" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:id="@id/ll_filter_group_1" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="18.2dp">
+                <LinearLayout android:id="@id/ll_filter_1" android:layout_width="fill_parent" android:layout_height="59.1dp" android:layout_margin="9.1dp">
+                    <TextView android:textSize="21.8dp" android:textColor="@color/color_poem_title" android:gravity="center_vertical" android:id="@id/tv_filter_1" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="9.1dp" android:layout_marginRight="4.5dp" android:text="朝代：" />
+                    <TextView android:textSize="20.5dp" android:textColor="@color/ui_cyan_control" android:gravity="center_vertical" android:id="@id/tv_filter_1_result" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="不限" android:singleLine="true" />
+                </LinearLayout>
+                <ImageView android:background="@color/color_26CEAD53" android:layout_width="fill_parent" android:layout_height="1.4dp" android:layout_marginLeft="9.1dp" android:layout_marginRight="9.1dp" />
+                <app.zengpu.com.utilskit.NoScrollGridView android:id="@id/gv_filter_items_1" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="9.1dp" android:layout_marginTop="18.2dp" android:layout_marginRight="9.1dp" android:layout_marginBottom="18.2dp" android:horizontalSpacing="18.2dp" android:verticalSpacing="18.2dp" android:numColumns="3" android:choiceMode="singleChoice" android:listSelector="@android:color/transparent" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/ll_filter_group_2" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="18.2dp">
+                <LinearLayout android:id="@id/ll_filter_2" android:layout_width="fill_parent" android:layout_height="59.1dp" android:layout_margin="9.1dp">
+                    <TextView android:textSize="21.8dp" android:textColor="@color/color_poem_title" android:gravity="center_vertical" android:id="@id/tv_filter_2" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="9.1dp" android:layout_marginRight="4.5dp" android:text="朝代：" />
+                    <TextView android:textSize="20.5dp" android:textColor="@color/ui_cyan_control" android:gravity="center_vertical" android:id="@id/tv_filter_2_result" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="不限" android:singleLine="true" />
+                </LinearLayout>
+                <ImageView android:background="@color/color_26CEAD53" android:layout_width="fill_parent" android:layout_height="1.4dp" android:layout_marginLeft="9.1dp" android:layout_marginRight="9.1dp" />
+                <app.zengpu.com.utilskit.NoScrollGridView android:id="@id/gv_filter_items_2" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="9.1dp" android:layout_marginTop="18.2dp" android:layout_marginRight="9.1dp" android:layout_marginBottom="18.2dp" android:horizontalSpacing="18.2dp" android:verticalSpacing="18.2dp" android:numColumns="3" android:choiceMode="singleChoice" android:listSelector="@android:color/transparent" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/ll_filter_group_3" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="18.2dp">
+                <LinearLayout android:id="@id/ll_filter_3" android:layout_width="fill_parent" android:layout_height="59.1dp" android:layout_margin="9.1dp">
+                    <TextView android:textSize="21.8dp" android:textColor="@color/color_poem_title" android:gravity="center_vertical" android:id="@id/tv_filter_3" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="9.1dp" android:layout_marginRight="4.5dp" android:text="朝代：" />
+                    <TextView android:textSize="20.5dp" android:textColor="@color/ui_cyan_control" android:gravity="center_vertical" android:id="@id/tv_filter_3_result" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="不限" android:singleLine="true" />
+                </LinearLayout>
+                <ImageView android:background="@color/color_26CEAD53" android:layout_width="fill_parent" android:layout_height="1.4dp" android:layout_marginLeft="9.1dp" android:layout_marginRight="9.1dp" />
+                <app.zengpu.com.utilskit.NoScrollGridView android:id="@id/gv_filter_items_3" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="9.1dp" android:layout_marginTop="18.2dp" android:layout_marginRight="9.1dp" android:layout_marginBottom="36.4dp" android:horizontalSpacing="9.1dp" android:verticalSpacing="18.2dp" android:numColumns="3" android:choiceMode="singleChoice" android:listSelector="@android:color/transparent" />
+            </LinearLayout>
+            <ImageView android:background="@android:color/transparent" android:layout_width="fill_parent" android:layout_height="45.5dp" />
+        </LinearLayout>
+    </ScrollView>
+    <LinearLayout android:fitsSystemWindows="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true" android:layout_alignParentBottom="true">
+        <androidx.appcompat.widget.AppCompatImageButton android:id="@id/fab" android:layout_width="96.0dip" android:layout_height="56.0dip" android:layout_marginBottom="@dimen/fab_margin" android:background="@drawable/home_pill_glass_pressable" android:src="@drawable/ic_check_white_24dp" android:tint="@color/ui_cyan_on_surface" android:scaleType="centerInside" android:padding="16.0dip" />
+    </LinearLayout>
+</RelativeLayout>

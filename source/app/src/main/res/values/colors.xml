@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorAccent">#ffcead53</color>
+    <color name="colorPrimary">#fffdfbf8</color>
+    <color name="colorPrimaryDark">#fffdfbf8</color>
+    <color name="colorStatusBar_303135">#ff303135</color>
+    <color name="colorToolbar_393a3f">#ff393a3f</color>
+    
+    <color name="color_000000">#ff000000</color>
+    <color name="color_16CEAD53">#16cead53</color>
+    <color name="color_22000000">#22000000</color>
+    <color name="color_26CEAD53">#26cead53</color>
+    
+    
+    <color name="color_485882">#ff485882</color>
+    <color name="color_4a4a4a">#ff4a4a4a</color>
+    
+    
+    
+    <color name="color_99000000">#99000000</color>
+    <color name="color_99CEAD53">#99cead53</color>
+    <color name="color_CEAD53">#ffcead53</color>
+    <color name="color_FDFBF8">#fffdfbf8</color>
+    
+    
+    <color name="color_bbCEAD53">#bbcead53</color>
+    
+    <color name="color_ccFDFBF8">#ccfdfbf8</color>
+    <color name="color_cccccc">#ffcccccc</color>
+    <color name="color_content_bg">#ffffffff</color>
+    <color name="color_d9d4ce">#ffd9d4ce</color>
+    
+    <color name="color_f8f6f4">#fff8f6f4</color>
+    <color name="color_ffffff">#ffffffff</color>
+    <color name="color_poem_content">#ff666666</color>
+    
+    <color name="home_glass_cyan">#FF86B9B2</color>
+    <color name="ui_cyan_surface">#FFB3D7D2</color>
+    <color name="ui_cyan_on_surface">#FF193B39</color>
+    <color name="ui_cyan_control">#FF427A74</color>
+    <color name="home_glass_clear">#00B3D7D2</color>
+    <color name="home_glass_feedback">#64B3D7D2</color>
+    <color name="home_glass_light">#44B3D7D2</color>
+    <color name="home_glass_body">#52B3D7D2</color>
+    <color name="home_glass_base">#5AB3D7D2</color>
+    <color name="home_glass_rim">#69B3D7D2</color>
+    <color name="home_glass_glint">#25B3D7D2</color>
+    <color name="ui_pill_top">#FFEDF7F4</color>
+    <color name="ui_pill_body">#FFDFEFEB</color>
+    <color name="ui_pill_base">#FFCDE2DD</color>
+    <color name="ui_pill_rim">#8C86B9B2</color>
+    <color name="ui_pill_glint">#59FFFFFF</color>
+    <!-- v315：透明液态玻璃（问AI/账户页按钮、阅读与引导页底栏）——日间近透明，夜间由 values-night 覆盖为灰色 -->
+    <color name="glass_neutral_top">#B3FFFFFF</color>
+    <color name="glass_neutral_body">#80FFFFFF</color>
+    <color name="glass_neutral_base">#4DFFFFFF</color>
+    <color name="glass_neutral_rim">#40666666</color>
+    <color name="glass_neutral_glint">#B3FFFFFF</color>
+    
+    <color name="color_poem_title">#ff3d3d3d</color>
+    <color name="color_tablayout_divide">#ffaaaaaa</color>
+    
+    
+    <color name="mtrl_btn_bg_color_disabled">#1f000000</color>
+</resources>

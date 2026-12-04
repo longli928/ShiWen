@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 外层导航由 Compose 管理；保留两个容器 ID，供 FragmentPagerAdapter 恢复原页面。 -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:nestedScrollingEnabled="true"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <androidx.viewpager.widget.ViewPager
+        android:id="@id/poem_viewpager"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+    <androidx.viewpager.widget.ViewPager
+        android:id="@id/book_viewpager"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone" />
+</FrameLayout>

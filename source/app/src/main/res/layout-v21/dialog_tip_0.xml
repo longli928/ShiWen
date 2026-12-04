@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:orientation="vertical" android:id="@id/cv_container" android:fitsSystemWindows="false" android:layout_width="377.5dp" android:layout_height="wrap_content" android:layout_margin="0.0dip" app:cardCornerRadius="14.0dip" app:cardElevation="5.0dip" app:cardUseCompatPadding="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/ll_sub_contaner" android:layout_width="377.5dp" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center" android:padding="9.1dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="13.6dp">
+            <RelativeLayout android:id="@id/rl_logo" android:background="@drawable/shape_circle" android:layout_width="91.0dp" android:layout_height="91.0dp">
+                <TextView android:id="@id/tv_title_v" android:background="@mipmap/ic_gsw_black" android:layout_width="65.5dp" android:layout_height="20.0dp" android:layout_centerInParent="true" />
+            </RelativeLayout>
+        </LinearLayout>
+        <TextView android:textSize="18.2dp" android:textColor="@color/color_poem_title" android:gravity="center_vertical" android:autoLink="email" android:layout_gravity="center_horizontal" android:id="@id/tv_msg" android:paddingLeft="27.3dp" android:paddingRight="27.3dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="13.6dp" android:minHeight="227.4dp" android:text="tip" android:lineSpacingMultiplier="1.1" android:letterSpacing="0.1" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="59.1dp" android:layout_margin="13.6dp">
+            <TextView android:textSize="18.2dp" android:textColor="@color/color_poem_title" android:gravity="center" android:id="@id/tv_cancel" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="取消" android:layout_weight="1.0" />
+            <TextView android:textSize="18.2dp" android:textColor="@color/color_poem_title" android:gravity="center" android:id="@id/tv_ok" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="明了 " android:layout_weight="1.0" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/rl_root" android:fitsSystemWindows="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:keepScreenOn="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <app.errang.com.poems.widget.VerticalSlideCoverView android:id="@id/scv_cover" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <androidx.cardview.widget.CardView android:id="@id/cv_cover" android:layout_width="fill_parent" android:layout_height="fill_parent" app:cardBackgroundColor="@color/colorPrimary" app:cardCornerRadius="0.0dip" app:cardElevation="9.1dp">
+            <RelativeLayout android:id="@id/rl_author" android:background="@color/colorPrimary" android:fitsSystemWindows="false" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <TextView android:textSize="22.7dp" android:textColor="@color/color_poem_title" android:gravity="center_horizontal" android:id="@id/tv_poem_title_invisible" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="68.2dp" android:layout_marginTop="45.5dp" android:layout_marginRight="68.2dp" android:singleLine="false" android:textIsSelectable="true" />
+                <app.zengpu.com.utilskit.widget.imageview.CircleImageView android:id="@id/civ_header" android:visibility="visible" android:layout_width="109.2dp" android:layout_height="109.2dp" android:layout_marginTop="113.7dp" android:scaleType="centerCrop" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" android:transitionName="@string/transition_string_author_header" />
+                <TextView android:textSize="19.1dp" android:textColor="@color/color_poem_title" android:id="@id/tv_author_v" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="22.7dp" android:layout_below="@id/civ_header" android:layout_centerHorizontal="true" android:transitionName="@string/transition_string_author_name" />
+                <TextView android:textSize="36.4dp" android:textColor="@color/color_poem_title" android:id="@id/tv_poem_title_big" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="22.7dp" android:layout_marginRight="22.7dp" android:layout_marginBottom="91.0dp" android:layout_alignParentBottom="true" android:transitionName="@string/transition_string_poem_name" />
+                <RelativeLayout android:id="@id/rl_audio_play" android:layout_width="fill_parent" android:layout_height="91.0dp" android:layout_marginLeft="22.7dp" android:layout_marginRight="22.7dp" android:layout_alignParentBottom="true">
+                    <Button android:id="@id/btn_play" android:background="@mipmap/ic_play" android:visibility="gone" android:layout_width="36.4dp" android:layout_height="36.4dp" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+                    <Button android:id="@id/btn_pause" android:background="@mipmap/ic_pause" android:visibility="gone" android:layout_width="45.5dp" android:layout_height="45.5dp" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+                    <Button android:id="@id/btn_audio" android:background="@mipmap/audio" android:visibility="visible" android:layout_width="36.4dp" android:layout_height="36.4dp" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+                    <SeekBar android:id="@id/sb_bar" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginRight="45.5dp" android:progressDrawable="@drawable/seekbar_progress" android:thumb="@drawable/shape_seekbar_thumb_normal" android:layout_centerVertical="true" />
+                    <TextView android:textColor="@color/color_poem_title" android:gravity="center_vertical" android:id="@id/tv_audio_load_tip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginRight="45.5dp" android:text="正在准备朗诵..." android:layout_centerVertical="true" />
+                </RelativeLayout>
+                <ImageView android:id="@id/iv_back" android:layout_width="wrap_content" android:layout_height="59.1dp" android:layout_marginLeft="13.6dp" android:layout_alignParentTop="true" app:srcCompat="@drawable/ic_arrow_back_black_24dp" />
+            </RelativeLayout>
+        </androidx.cardview.widget.CardView>
+        <RelativeLayout android:id="@id/rl_poem_content" android:background="@color/colorPrimary" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <ScrollView android:scrollbarSize="2.0dip" android:id="@id/hsv_view" android:background="@color/colorPrimary" android:paddingLeft="36.4dp" android:paddingTop="91.0dp" android:paddingRight="36.4dp" android:paddingBottom="54.6dp" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="fill_parent" android:fillViewport="true">
+                <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <app.zengpu.com.utilskit.widget.textView.SelectableTextView android:textSize="22.7dp" android:textColor="@color/color_poem_content" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_poem_content" android:layout_width="fill_parent" android:layout_height="wrap_content" android:lineSpacingMultiplier="1.5" app:textHeightColor="@color/colorAccent" app:textJustify="false" />
+                    <app.errang.com.poems.widget.JustifyTextView android:textSize="22.7dp" android:textColor="@color/color_poem_content" android:id="@id/tv_poem_zhujie" android:layout_width="fill_parent" android:layout_height="wrap_content" android:lineSpacingMultiplier="1.5" />
+                    <app.errang.com.poems.widget.JustifyTextView android:textSize="22.7dp" android:textColor="@color/color_poem_content" android:id="@id/tv_poem_fanyi" android:layout_width="fill_parent" android:layout_height="wrap_content" android:lineSpacingMultiplier="1.5" />
+                    <app.errang.com.poems.widget.JustifyTextView android:textSize="22.7dp" android:textColor="@color/color_poem_content" android:id="@id/tv_poem_shangxi" android:layout_width="fill_parent" android:layout_height="wrap_content" android:lineSpacingMultiplier="1.5" />
+                </LinearLayout>
+            </ScrollView>
+            <TextView android:textSize="13.6dp" android:textColor="@color/color_poem_title" android:id="@id/tv_poem_page" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="13.6dp" android:text="•1/1•" android:singleLine="false" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+            <androidx.cardview.widget.CardView android:id="@id/cv_bottom_bar" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" app:cardBackgroundColor="@color/colorPrimary" app:cardCornerRadius="0.0dip" app:cardElevation="9.1dp">
+                <LinearLayout android:orientation="horizontal" android:id="@id/ll_bottom_bar" android:paddingLeft="45.5dp" android:paddingRight="45.5dp" android:layout_width="fill_parent" android:layout_height="68.2dp">
+                    <RelativeLayout android:gravity="center" android:id="@id/rl_content" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0">
+                        <TextView android:textSize="16.4dp" android:gravity="center" android:id="@id/tv_content" android:background="@drawable/selector_poemdetail_item_bg" android:layout_width="54.6dp" android:layout_height="54.6dp" android:text="原文" android:layout_centerInParent="true" android:elevation="9.1dp" />
+                    </RelativeLayout>
+                    <RelativeLayout android:id="@id/rl_zhujie" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0">
+                        <TextView android:textSize="16.4dp" android:gravity="center" android:id="@id/tv_zhujie" android:background="@drawable/selector_poemdetail_item_bg" android:layout_width="54.6dp" android:layout_height="54.6dp" android:text="注解" android:layout_centerInParent="true" android:elevation="9.1dp" />
+                    </RelativeLayout>
+                    <RelativeLayout android:id="@id/rl_fanyi" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0">
+                        <TextView android:textSize="16.4dp" android:gravity="center" android:id="@id/tv_fanyi" android:background="@drawable/selector_poemdetail_item_bg" android:layout_width="54.6dp" android:layout_height="54.6dp" android:text="译文" android:layout_centerInParent="true" android:elevation="9.1dp" />
+                    </RelativeLayout>
+                    <RelativeLayout android:gravity="center" android:id="@id/rl_shangxi" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0">
+                        <TextView android:textSize="16.4dp" android:gravity="center" android:id="@id/tv_shangxi" android:background="@drawable/selector_poemdetail_item_bg" android:layout_width="54.6dp" android:layout_height="54.6dp" android:text="赏析" android:layout_centerInParent="true" android:elevation="9.1dp" />
+                    </RelativeLayout>
+                    <RelativeLayout android:gravity="center" android:id="@id/rl_ask" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0">
+                        <TextView android:textSize="16.4dp" android:gravity="center" android:id="@id/tv_ask" android:background="@drawable/selector_poemdetail_item_bg" android:layout_width="54.6dp" android:layout_height="54.6dp" android:text="问AI" android:layout_centerInParent="true" android:elevation="9.1dp" />
+                    </RelativeLayout>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+            <RelativeLayout android:id="@id/rl_topbar" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="14.6dp" android:textColor="@color/color_poem_title" android:id="@id/tv_poem_title_small" android:layout_width="227.5dp" android:layout_height="wrap_content" android:layout_marginLeft="22.7dp" android:layout_marginTop="13.6dp" android:layout_marginRight="22.7dp" android:singleLine="false" />
+                <LinearLayout android:id="@id/ll_share_favorite" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="22.7dp" android:layout_marginTop="18.2dp" android:layout_marginRight="22.7dp" android:layout_alignParentRight="true">
+                    <TextView android:id="@id/tv_share" android:background="@drawable/ic_share_poem" android:visibility="visible" android:layout_width="27.3dp" android:layout_height="27.3dp" android:layout_marginRight="13.6dp" />
+                    <TextView android:id="@id/tv_favorite" android:background="@drawable/selector_favorite_poem" android:layout_width="27.3dp" android:layout_height="27.3dp" />
+                </LinearLayout>
+            </RelativeLayout>
+        </RelativeLayout>
+    </app.errang.com.poems.widget.VerticalSlideCoverView>
+</RelativeLayout>

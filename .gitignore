@@ -1,0 +1,19 @@
+# 构建产物与本地配置
+build/
+.gradle/
+.idea/
+local.properties
+*.iml
+
+# 开发数据与内部文档（不入库）
+交付包/
+备份/
+重写项目文档.MD
+
+# 构建与签名产物
+*.apk
+*.aab
+*.zip
+*.jks
+*.keystore
+*.pass

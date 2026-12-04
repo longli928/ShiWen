@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- v315：收藏·生字条目——外形与诗文列表一致：玻璃行 + 圆形字符徽标 + 标题/作者行 + 正文。 -->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="fill_parent" android:layout_height="wrap_content"
+    android:layout_marginLeft="7.3dp" android:layout_marginTop="4.5dp" android:layout_marginRight="7.3dp" android:layout_marginBottom="4.5dp"
+    android:background="@drawable/home_row_glass_pressable"
+    android:paddingLeft="20.0dp" android:paddingTop="20.0dp" android:paddingRight="20.0dp" android:paddingBottom="20.0dp"
+    android:addStatesFromChildren="true">
+    <TextView android:id="@id/tv_hanzi" android:layout_width="50.9dp" android:layout_height="50.9dp"
+        android:layout_alignParentLeft="true" android:layout_alignParentTop="true"
+        android:background="@drawable/selector_poemdetail_item_bg"
+        android:gravity="center" android:includeFontPadding="false"
+        android:textSize="24.0dp" android:textColor="@color/color_poem_title" />
+    <RelativeLayout android:id="@id/rl_hanzi" android:layout_width="fill_parent" android:layout_height="wrap_content"
+        android:paddingLeft="12.7dp" android:layout_toRightOf="@id/tv_hanzi" android:layout_alignParentTop="true">
+        <LinearLayout android:id="@+id/ll_hanzi_title" android:orientation="horizontal" android:gravity="bottom"
+            android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true">
+            <TextView android:id="@id/tv_hanzi_pinyin" android:layout_width="0.0dip" android:layout_weight="1.0"
+                android:layout_height="wrap_content" android:textSize="20.0dp" android:textColor="@color/color_poem_title"
+                android:includeFontPadding="false" android:maxLines="1" android:ellipsize="none" />
+            <TextView android:id="@id/tv_hanzi_bushou" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginLeft="9.1dp" android:layout_gravity="bottom" android:textSize="15.5dp"
+                android:textColor="@color/colorAccent" android:maxLines="1" android:ellipsize="end" />
+        </LinearLayout>
+        <app.zengpu.com.utilskit.widget.textView.ExpandableTextView android:id="@id/tv_content"
+            android:layout_width="fill_parent" android:layout_height="wrap_content"
+            android:layout_below="@id/ll_hanzi_title" android:layout_marginTop="16.4dp"
+            app:animDuration="200" app:collapseText="收起" app:expandText="详细" app:maxCollapsedLines="3">
+            <app.errang.com.poems.widget.JustifyTextView android:id="@id/expandable_text"
+                android:layout_width="fill_parent" android:layout_height="wrap_content"
+                android:textSize="19.1dp" android:textColor="@color/color_poem_content" android:lineSpacingExtra="4.5dp" />
+            <TextView android:id="@id/expand_collapse" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_gravity="right" android:textSize="19.1dp" android:textColor="@color/colorAccent" />
+        </app.zengpu.com.utilskit.widget.textView.ExpandableTextView>
+    </RelativeLayout>
+</RelativeLayout>
