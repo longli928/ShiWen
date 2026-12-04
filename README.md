@@ -54,6 +54,7 @@
 | 作者头像 | 古文岛 |
 | 锁屏与桌面小部件的每日一句 | 今日诗词（[jinrishici.com](https://www.jinrishici.com/)） |
 | 译文、注解、赏析与 AI 问答 | 自建 AI 服务 |
+| AI返回内容 | DeepSeek、GLM、Gemini |
 | 正文与海报字体 | [霞鹜新致宋（LXGW Neo ZhiSong）](https://github.com/lxgw/LxgwNeoZhiSong)，作者 lxgw |
 | 离线词典 | 应用内置词库 |
 
