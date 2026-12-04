@@ -1,34 +1,40 @@
 # 诗文
 
-一款安静的古典诗文阅读应用（Android）。
+《诗文》是一款古典诗文阅读应用，支持 Android 5.0（API 21）及以上系统。
 
-以「诗文 · 章句 · 典籍」三条线组织内容，提供横竖排阅读、译文注解赏析、云端与本地收藏、锁屏诗文、桌面小部件、古风海报分享与 AI 问答。
+本项目基于原作者 **@devilist01** 开发的《古诗文》（商店版 1.3.2，包名 `app.errang.com.poems`）的反编译产物，将界面、业务逻辑与网络层完整重写为 Kotlin 工程。重写版包名 `com.ShiWen`，界面风格与交互流程沿用原版。
 
-本项目基于原版 APP 的反编译产物，把整套应用（界面、业务逻辑、网络网关）完整重写为标准 Gradle + Kotlin 工程，界面与交互沿用原版。
+## 预览截图
+
+<p align="center">
+  <img src="screenshots/home.png" width="320" alt="首页 · 章句列表">
+</p>
 
 ## 功能特性
 
 | 模块 | 说明 |
 |---|---|
-| 首页 | 诗文 / 章句 / 典籍 三个分类，切换顺滑，列表滚动有入场动画 |
-| 阅读 | 横排、竖排两种版式；字号、字距、行距可调；原文、译文、注解、赏析四栏对照 |
-| 翻章 | 竖排章尾右滑、章首左滑；横排章尾上滑、章首下拉；短章同样支持 |
-| 典籍 | 诗经、楚辞、论语、四书五经逐章阅读 |
-| 检索 | 诗文搜索、按朝代与体裁筛选章句、汉字词典与词句释义 |
-| 收藏 | 云端收藏、生字收藏、本地收藏三类，支持多端同步与导出 |
-| 问 AI | 译文、注解、赏析与自由问答，点开哪个页签才请求哪一项 |
-| 锁屏 | 时间、日期与诗文构成的锁屏界面，跟随系统息屏 |
-| 海报 | 本地生成的古风长图：八款纸纹背景、可换主题、印章落款，保存到相册 |
+| 首页 | 诗文、章句、典籍三类内容，切换顺滑，列表滚动有入场动效 |
+| 阅读 | 横排、竖排两种版式，字号、字距、行距均可调节；原文与译文、注解、赏析并列对照 |
+| 翻章 | 左右或上下滑动即可翻章，长篇短篇都能顺畅衔接 |
+| 典籍 | 诗经、楚辞、论语、四书五经，可从目录直达任意篇目 |
+| 检索 | 按关键词检索诗文，按朝代、体裁筛选章句，内置汉字词典可查字义与词句 |
+| 收藏 | 云端收藏、生字收藏、本地收藏三类，登录后可多端同步，也支持导出 |
+| 问 AI | 译文、注解、赏析与自由问答，选中内容即可追问 |
+| 锁屏 | 时间、日期与诗文组成的锁屏，随系统息屏，点亮即见 |
+| 海报 | 一键生成古风长图，可换纸纹主题、加印章落款，直接保存到相册 |
 | 小部件 | 桌面展示每日诗文 |
 
 ## 数据来源
 
 | 数据 | 来源 |
 |---|---|
-| 诗文、章句、典籍正文与作者、朝代、体裁等信息 | 古诗文接口 `https://www.chinesepoetry.space/api/v1/`（主）与 `https://shiwen.longli.cc.cd/api/v1/`（备用），主接口不可用时自动切换 |
-| 搜索、筛选、词典释义 | 同上接口；离线词典为应用内置词库（`assets/ghydict.db`、`assets/pon.db`） |
-| 译文、注解、赏析与 AI 问答 | 自建 AI 接口（同上两个域名），仅上传所问诗文与问题文本 |
-| 正文与海报所用字体 | 霞鹜新致宋（LXGW Neo ZhiSong），SIL Open Font License 1.1 |
+| 诗文、章句、典籍正文与作者、朝代、体裁等信息 | ChinesePoetry（[chinesepoetry.space](https://www.chinesepoetry.space/)），主站不可用时自动切换至自建备用接口 |
+| 作者头像 | 古文岛 |
+| 锁屏与桌面小部件的每日一句 | 今日诗词（[jinrishici.com](https://www.jinrishici.com/)） |
+| 译文、注解、赏析与 AI 问答 | 自建 AI 服务 |
+| 正文与海报字体 | [霞鹜新致宋（LXGW Neo ZhiSong）](https://github.com/lxgw/LxgwNeoZhiSong)，作者 lxgw |
+| 离线词典 | 应用内置词库 |
 
 ## 技术栈
 
@@ -44,39 +50,26 @@
 ## 工程结构
 
 ```
-source/
-├─ app/
-│  ├─ build.gradle.kts        版本、签名、打包与依赖配置
-│  ├─ proguard-rules.pro      收缩规则
-│  └─ src/main/
-│     ├─ java/app/errang/com/poems/
-│     │  ├─ app/              首页框架、列表、分类与动效
-│     │  ├─ poems/            诗文列表、阅读、详情与海报
-│     │  ├─ books/            典籍分类、目录与正文
-│     │  ├─ main/             搜索、筛选、词典、设置与账户
-│     │  ├─ screenlocker/     锁屏界面与保活
-│     │  ├─ gateway/          网络接口与页面装配
-│     │  └─ data/ core/ widget/ appwidget/
-│     ├─ res/                 布局、图形、配色与海报背景
-│     └─ assets/              字体、词典与协议页面
-├─ build.gradle.kts / settings.gradle.kts / gradle.properties
-└─ build.ps1                  本地发布脚本
+.
+├─ source/                    Android 工程（Gradle 根目录）
+│  └─ app/
+│     ├─ build.gradle.kts     版本、打包与依赖配置
+│     ├─ proguard-rules.pro   收缩规则
+│     └─ src/main/
+│        ├─ java/app/errang/com/poems/
+│        │  ├─ app/           首页框架、列表、分类与动效
+│        │  ├─ poems/         诗文列表、阅读、详情与海报
+│        │  ├─ books/         典籍分类、目录与正文
+│        │  ├─ main/          搜索、筛选、词典、设置与账户
+│        │  ├─ screenlocker/  锁屏界面与保活
+│        │  ├─ gateway/       网络接口与页面装配
+│        │  └─ data/ core/ widget/ appwidget/
+│        ├─ res/              布局、图形、配色与海报背景
+│        └─ assets/           字体、词典与协议页面
+├─ screenshots/               预览截图
+├─ README.md
+└─ LICENSE
 ```
-
-## 从源码构建
-
-准备 JDK 17、Android SDK（platform 36、build-tools 36.1.0）与 Gradle 8.13。
-
-1. 自备签名文件，把 `app/build.gradle.kts` 中 `signingConfigs` 的 `storeFile`、`storePassword`、`keyAlias`、`keyPassword` 改成自己的配置（仓库不包含任何签名文件）。
-2. 工程路径含中文时，AGP 会拦截，`gradle.properties` 已设 `android.overridePathCheck=true`；若本机 Kotlin 编译守护进程不可用，请先把工程映射到纯英文盘符再构建。
-
-```powershell
-subst V: "<工程目录>"
-& <gradle>\bin\gradle.bat -p V:\source :app:assembleRelease
-subst V: /D
-```
-
-产物在 `source/app/build/outputs/apk/release/`。
 
 ## 隐私
 
@@ -94,4 +87,4 @@ subst V: /D
 
 本仓库代码以 [MIT 许可证](LICENSE) 发布。
 
-第三方内容与资源遵循各自许可：诗文数据版权归原内容提供方，字体（霞鹜新致宋）遵循 SIL Open Font License 1.1。
+第三方内容与资源遵循各自许可：诗文数据版权归原内容提供方所有；内置字体「霞鹜新致宋」遵循 IPA Font License 1.0。
