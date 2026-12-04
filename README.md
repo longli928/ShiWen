@@ -25,17 +25,12 @@
 
 ## 预览
 
-| 首页 · 诗文 | 首页 · 章句 | 阅读 · 横排 | 阅读 · 竖排 |
+| 首页 · 诗文 | 首页 · 章句 | 首页 · 一首 | 阅读 · 横排 |
 | :---: | :---: | :---: | :---: |
-| <img src="screenshots/poems.jpg" width="180" alt="首页 · 诗文"> | <img src="screenshots/sentences.jpg" width="180" alt="首页 · 章句"> | <img src="screenshots/read-horizontal.jpg" width="180" alt="阅读 · 横排"> | <img src="screenshots/read-vertical.jpg" width="180" alt="阅读 · 竖排"> |
-
-| 首页 · 一首 | 夜间模式 | 海报预览 |
-| :---: | :---: | :---: |
-| <img src="screenshots/onepoem.jpg" width="180" alt="首页 · 一首"> | <img src="screenshots/night.jpg" width="180" alt="夜间模式"> | <img src="screenshots/poster-preview.jpg" width="180" alt="海报预览"> |
-
-| 诗笺锁屏 | 桌面小部件 |
-| :---: | :---: |
-| <img src="screenshots/lock.jpg" width="180" alt="诗笺锁屏"> | <img src="screenshots/widget.jpg" width="180" alt="桌面小部件"> |
+| <img src="screenshots/poems.jpg" width="180" alt="首页 · 诗文"> | <img src="screenshots/sentences.jpg" width="180" alt="首页 · 章句"> | <img src="screenshots/onepoem.jpg" width="180" alt="首页 · 一首"> | <img src="screenshots/read-horizontal.jpg" width="180" alt="阅读 · 横排"> |
+| 阅读 · 竖排 | 夜间模式 | 诗笺锁屏 | 桌面小部件 |
+| :---: | :---: | :---: | :---: |
+| <img src="screenshots/read-vertical.jpg" width="180" alt="阅读 · 竖排"> | <img src="screenshots/night.jpg" width="180" alt="夜间模式"> | <img src="screenshots/lock.jpg" width="180" alt="诗笺锁屏"> | <img src="screenshots/widget.jpg" width="180" alt="桌面小部件"> |
 
 ---
 
