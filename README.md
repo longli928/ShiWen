@@ -82,6 +82,7 @@
 
 ```
 .
+├─ .github/workflows/release.yml  GitHub Actions 发布构建
 ├─ source/                    Android 工程（Gradle 根目录）
 │  └─ app/
 │     ├─ build.gradle.kts     版本、打包与依赖配置
@@ -101,6 +102,23 @@
 ├─ README.md
 └─ LICENSE
 ```
+
+---
+
+## Release 构建
+
+仓库内置 GitHub Actions 工作流 [`.github/workflows/release.yml`](.github/workflows/release.yml)：在 Actions 页面手动触发，或推送 `v*` 标签时自动构建 release APK，产物以 `ShiWen-<versionName>.apk` 上传，标签构建会自动附到对应 Release。
+
+构建使用仓库 Secrets 中的签名配置（Settings → Secrets and variables → Actions）：
+
+| Secret | 说明 |
+| :--- | :--- |
+| `SIGNING_KEY_STORE_BASE64` | keystore（.jks）文件的 Base64 内容 |
+| `SIGNING_STORE_PASSWORD` | keystore 库密码 |
+| `SIGNING_KEY_ALIAS` | 密钥别名 |
+| `SIGNING_KEY_PASSWORD` | 密钥密码 |
+
+签名读取顺序为：环境变量 → 本机 keystore 文件 → debug 签名。未配置任何签名时仍可构建，APK 使用 debug 签名，便于直接跑起来查看效果。
 
 ---
 

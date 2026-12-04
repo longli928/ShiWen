@@ -1,12 +1,35 @@
-import java.util.Properties
+import java.util.Base64
 
 plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.android")
 }
 
-val ksFile = file("F:/ykf/this_1/longli928.jks")
-val ksPassLines = file("F:/ykf/this_1/longli928.pass").readLines()
+// 签名来源优先级：环境变量（GitHub Actions Secrets） > 本机 keystore 文件 > debug 签名
+val localKeystore = file("F:/ykf/this_1/longli928.jks")
+val localPassFile = file("F:/ykf/this_1/longli928.pass")
+
+val ciKeystoreBase64 = System.getenv("SIGNING_KEY_STORE_BASE64")
+val ciKeystorePath = System.getenv("SIGNING_KEY_STORE")
+
+val releaseKeystore: File? = when {
+    !ciKeystoreBase64.isNullOrBlank() ->
+        layout.buildDirectory.file("ci-release.jks").get().asFile.also {
+            it.parentFile.mkdirs()
+            it.writeBytes(Base64.getMimeDecoder().decode(ciKeystoreBase64))
+        }
+    !ciKeystorePath.isNullOrBlank() -> file(ciKeystorePath)
+    localKeystore.exists() -> localKeystore
+    else -> null
+}
+
+val localPassLines = if (localPassFile.exists()) localPassFile.readLines() else emptyList()
+val releaseStorePassword = System.getenv("SIGNING_STORE_PASSWORD") ?: localPassLines.getOrNull(0)?.trim()
+val releaseKeyAlias = System.getenv("SIGNING_KEY_ALIAS") ?: "longli928"
+val releaseKeyPassword = System.getenv("SIGNING_KEY_PASSWORD") ?: localPassLines.getOrNull(1)?.trim()
+
+val hasReleaseSigning = releaseKeystore != null &&
+    !releaseStorePassword.isNullOrBlank() && !releaseKeyPassword.isNullOrBlank()
 
 android {
     namespace = "com.ShiWen"
@@ -22,13 +45,15 @@ android {
     }
 
     signingConfigs {
-        create("release") {
-            storeFile = ksFile
-            storePassword = ksPassLines[0].trim()
-            keyAlias = "longli928"
-            keyPassword = ksPassLines[1].trim()
-            enableV1Signing = true
-            enableV2Signing = true
+        if (hasReleaseSigning) {
+            create("release") {
+                storeFile = releaseKeystore
+                storePassword = releaseStorePassword
+                keyAlias = releaseKeyAlias
+                keyPassword = releaseKeyPassword
+                enableV1Signing = true
+                enableV2Signing = true
+            }
         }
     }
 
@@ -37,10 +62,14 @@ android {
             isMinifyEnabled = true
             isShrinkResources = true
             proguardFiles(getDefaultProguardFile("proguard-android.txt"), "proguard-rules.pro")
-            signingConfig = signingConfigs.getByName("release")
+            signingConfig = if (hasReleaseSigning) {
+                signingConfigs.getByName("release")
+            } else {
+                signingConfigs.getByName("debug")
+            }
         }
         debug {
-            signingConfig = signingConfigs.getByName("release")
+            if (hasReleaseSigning) signingConfig = signingConfigs.getByName("release")
         }
     }
 
